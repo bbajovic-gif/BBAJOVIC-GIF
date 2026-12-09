@@ -1,5 +1,9 @@
 const all=window.VIDEO_RECORDS||[], section=document.body.dataset.section;
-const rows=all.filter(r=>r.section===section&&(document.body.dataset.promotions!=='true'||r.on_promotion===true));let kind=new URLSearchParams(location.search).get('kind')||'';
+const initialQuery=new URLSearchParams(location.search), promotionsOnly=document.body.dataset.promotions==='true';
+const fullCollection=section==='video'&&!promotionsOnly&&initialQuery.get('collection')==='all';
+const rows=all.filter(r=>(fullCollection||r.section===section)&&(!promotionsOnly||r.on_promotion===true));
+let kind=initialQuery.get('kind')||'';
+if(fullCollection){document.querySelector('.hero h1').textContent='Full Video Collection';document.title='Full Video Collection | BBaya.net';}
 const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=v=>'CA$'+Number(v).toFixed(2),key='bbaya-video-preview-cart-v1';
 let cart=[];try{cart=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){}if(!Array.isArray(cart))cart=[];
@@ -11,7 +15,7 @@ function details(id){const r=rows.find(r=>r.copy_id===id);if(!r)return;$('detail
 $('categories').className='categories';$('categories').innerHTML=['','Film','TV','Box Set'].map(k=>`<button data-kind="${k}">${k||'All items'} <span>${rows.filter(r=>!k||r.kind===k).length}</span></button>`).join('');
 [...new Set(rows.map(r=>r.format))].sort().forEach(f=>$('format').add(new Option(f,f)));
 $('stats').innerHTML=[['Items',rows.length],['Movies',rows.filter(r=>r.kind==='Film').length],['TV',rows.filter(r=>r.kind==='TV').length],['Box sets',rows.filter(r=>r.kind==='Box Set').length],['For sale',rows.filter(r=>r.can_buy).length]].map(x=>`<div><b>${x[1]}</b>${x[0]}</div>`).join('');
-const initialQuery=new URLSearchParams(location.search);if(initialQuery.get('availability')==='AVAILABLE')$('availability').value='sale';
+if(initialQuery.get('availability')==='AVAILABLE')$('availability').value='sale';
 ['search','format','availability','sort'].forEach(id=>$(id).addEventListener('input',render));
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-kind')){kind=b.dataset.kind;render()}if(b.dataset.open)details(b.dataset.open);if(b.hasAttribute('data-close'))b.closest('dialog').close();if(b.dataset.add){const r=all.find(r=>r.copy_id===b.dataset.add);if(r?.can_buy&&!cart.includes(r.copy_id))cart.push(r.copy_id);cartRender();b.textContent='Added to selection'}if(b.dataset.remove){cart=cart.filter(id=>id!==b.dataset.remove);cartRender()}});
 $('cart-toggle').onclick=()=>{$('cart').showModal();cartRender()};render();cartRender();if(initialQuery.get('id'))details(initialQuery.get('id'));
