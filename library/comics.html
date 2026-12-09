@@ -142,6 +142,8 @@ filters.addEventListener('click', event => {
     render();
 });
 search.addEventListener('input', render);
+search.value = new URLSearchParams(location.search).get('q') || '';
+if (search.value) render();
 grid.addEventListener('click', event => {
     const button = event.target.closest('[data-details]');
     if (!button) return;
