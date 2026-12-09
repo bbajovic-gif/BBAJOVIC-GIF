@@ -11,7 +11,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0033.webp"
+      "cover": "assets/comic-covers/bb-com-0033.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0088",
@@ -24,7 +25,8 @@
       "category": "tpb",
       "series": "Anti Hero TP (DC Comics)",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0017",
@@ -37,7 +39,8 @@
       "category": "tpb",
       "series": "Archie 50 Times An American Icon",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0017.webp"
+      "cover": "assets/comic-covers/bb-com-0017.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0078",
@@ -50,7 +53,8 @@
       "category": "tpb",
       "series": "Betty & Veronica: Beach Bash TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0031",
@@ -63,7 +67,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0031.webp"
+      "cover": "assets/comic-covers/bb-com-0031.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0028",
@@ -76,7 +81,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0028.webp"
+      "cover": "assets/comic-covers/bb-com-0028.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0062",
@@ -89,7 +95,8 @@
       "category": "manga",
       "series": "Canis Dear Mr Rain",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0011",
@@ -102,7 +109,8 @@
       "category": "graphic-novel",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0011.webp"
+      "cover": "assets/comic-covers/bb-com-0011.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0083",
@@ -115,7 +123,8 @@
       "category": "graphic-novel",
       "series": "Cat Ninja",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0009",
@@ -128,7 +137,8 @@
       "category": "graphic-novel",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0009.webp"
+      "cover": "assets/comic-covers/bb-com-0009.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0061",
@@ -141,7 +151,8 @@
       "category": "series",
       "series": "Critical Role: Vox Machina Origins II",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0046",
@@ -154,7 +165,8 @@
       "category": "series",
       "series": "Critical Role: Vox Machina Origins II",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0046.webp"
+      "cover": "assets/comic-covers/bb-com-0046.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0058",
@@ -167,7 +179,8 @@
       "category": "series",
       "series": "Critical Role: Vox Machina Origins II",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0058.webp"
+      "cover": "assets/comic-covers/bb-com-0058.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0047",
@@ -180,7 +193,8 @@
       "category": "series",
       "series": "Critical Role: Vox Machina Origins II",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0047.webp"
+      "cover": "assets/comic-covers/bb-com-0047.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0045",
@@ -193,7 +207,8 @@
       "category": "series",
       "series": "Critical Role: Vox Machina Origins II",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0045.webp"
+      "cover": "assets/comic-covers/bb-com-0045.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0018",
@@ -206,7 +221,8 @@
       "category": "graphic-novel",
       "series": "Edge (Crossgen)",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0018.webp"
+      "cover": "assets/comic-covers/bb-com-0018.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0025",
@@ -219,7 +235,8 @@
       "category": "graphic-novel",
       "series": "Forge",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0025.webp"
+      "cover": "assets/comic-covers/bb-com-0025.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0038",
@@ -232,7 +249,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0038.webp"
+      "cover": "assets/comic-covers/bb-com-0038.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0029",
@@ -245,7 +263,8 @@
       "category": "tpb",
       "series": "Dark Corridor",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0029.webp"
+      "cover": "assets/comic-covers/bb-com-0029.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0030",
@@ -258,7 +277,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0030.webp"
+      "cover": "assets/comic-covers/bb-com-0030.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0006",
@@ -271,7 +291,8 @@
       "category": "tpb",
       "series": "Death: The High Cost of Living",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0006.webp"
+      "cover": "assets/comic-covers/bb-com-0006.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0007",
@@ -284,7 +305,8 @@
       "category": "tpb",
       "series": "Death: The Time of Your Life",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0007.webp"
+      "cover": "assets/comic-covers/bb-com-0007.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0024",
@@ -297,7 +319,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0024.webp"
+      "cover": "assets/comic-covers/bb-com-0024.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0080",
@@ -310,7 +333,8 @@
       "category": "manga",
       "series": "Fruits Basket",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0077",
@@ -323,7 +347,8 @@
       "category": "manga",
       "series": "Fruits Basket",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0090",
@@ -336,7 +361,8 @@
       "category": "manga",
       "series": "Gravitation",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0021",
@@ -349,7 +375,8 @@
       "category": "tpb",
       "series": "Highlander: The American Dream",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0021.webp"
+      "cover": "assets/comic-covers/bb-com-0021.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0081",
@@ -362,7 +389,8 @@
       "category": "manga",
       "series": "InuYasha",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0086",
@@ -375,7 +403,8 @@
       "category": "manga",
       "series": "InuYasha",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0085",
@@ -388,7 +417,8 @@
       "category": "manga",
       "series": "InuYasha",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0082",
@@ -401,7 +431,8 @@
       "category": "manga",
       "series": "InuYasha",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0015",
@@ -414,7 +445,8 @@
       "category": "tpb",
       "series": "Jughead TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0015.webp"
+      "cover": "assets/comic-covers/bb-com-0015.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0010",
@@ -427,7 +459,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0010.webp"
+      "cover": "assets/comic-covers/bb-com-0010.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0040",
@@ -440,7 +473,8 @@
       "category": "tpb",
       "series": "Lazarus (2013) HC / TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0040.webp"
+      "cover": "assets/comic-covers/bb-com-0040.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0034",
@@ -453,7 +487,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0034.webp"
+      "cover": "assets/comic-covers/bb-com-0034.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0039",
@@ -466,7 +501,8 @@
       "category": "tpb",
       "series": "Lazarus (2013) HC / TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0039.webp"
+      "cover": "assets/comic-covers/bb-com-0039.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0035",
@@ -479,7 +515,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0035.webp"
+      "cover": "assets/comic-covers/bb-com-0035.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0032",
@@ -492,7 +529,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0032.webp"
+      "cover": "assets/comic-covers/bb-com-0032.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0079",
@@ -505,7 +543,8 @@
       "category": "manga",
       "series": "Manga Metamorphosis",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0036",
@@ -518,7 +557,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0036.webp"
+      "cover": "assets/comic-covers/bb-com-0036.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0084",
@@ -531,7 +571,8 @@
       "category": "graphic-novel",
       "series": "Miles Morales Stranger Tides",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0013",
@@ -544,7 +585,8 @@
       "category": "tpb",
       "series": "Miraculous Origins TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0013.webp"
+      "cover": "assets/comic-covers/bb-com-0013.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0027",
@@ -557,7 +599,8 @@
       "category": "tpb",
       "series": "Morning Glories HC / TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0027.webp"
+      "cover": "assets/comic-covers/bb-com-0027.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0076",
@@ -570,7 +613,8 @@
       "category": "graphic-novel",
       "series": "Once Upon A Time (Marvel Comics)",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0012",
@@ -583,7 +627,8 @@
       "category": "manga",
       "series": "One-Punch Man (Viz Comics)",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0012.webp"
+      "cover": "assets/comic-covers/bb-com-0012.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0023",
@@ -596,7 +641,8 @@
       "category": "tpb",
       "series": "Outcast by Kirkman & Azaceta HC / TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0023.webp"
+      "cover": "assets/comic-covers/bb-com-0023.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0065",
@@ -609,7 +655,8 @@
       "category": "graphic-novel",
       "series": "Safe Area Gorazde",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0063",
@@ -622,7 +669,8 @@
       "category": "manga",
       "series": "Servant & Lord",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0064",
@@ -635,7 +683,8 @@
       "category": "manga",
       "series": "Seven Days Monday - Sunday Complete Gn",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0093",
@@ -648,7 +697,8 @@
       "category": "tpb",
       "series": "Seven To Eternity HC/TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0004",
@@ -661,7 +711,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0004.webp"
+      "cover": "assets/comic-covers/bb-com-0004.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0014",
@@ -674,7 +725,8 @@
       "category": "tpb",
       "series": "Roger Langridge's Snarked",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0014.webp"
+      "cover": "assets/comic-covers/bb-com-0014.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0008",
@@ -687,7 +739,8 @@
       "category": "tpb",
       "series": "Southern Bastards TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0008.webp"
+      "cover": "assets/comic-covers/bb-com-0008.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0050",
@@ -700,7 +753,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0050.webp"
+      "cover": "assets/comic-covers/bb-com-0050.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0049",
@@ -713,7 +767,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0049.webp"
+      "cover": "assets/comic-covers/bb-com-0049.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0048",
@@ -726,7 +781,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0048.webp"
+      "cover": "assets/comic-covers/bb-com-0048.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0051",
@@ -739,7 +795,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0051.webp"
+      "cover": "assets/comic-covers/bb-com-0051.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0052",
@@ -752,7 +809,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0052.webp"
+      "cover": "assets/comic-covers/bb-com-0052.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0053",
@@ -765,7 +823,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0053.webp"
+      "cover": "assets/comic-covers/bb-com-0053.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0054",
@@ -778,7 +837,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0054.webp"
+      "cover": "assets/comic-covers/bb-com-0054.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0055",
@@ -791,7 +851,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0055.webp"
+      "cover": "assets/comic-covers/bb-com-0055.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0057",
@@ -804,7 +865,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0057.webp"
+      "cover": "assets/comic-covers/bb-com-0057.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0056",
@@ -817,7 +879,8 @@
       "category": "series",
       "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0056.webp"
+      "cover": "assets/comic-covers/bb-com-0056.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0059",
@@ -830,7 +893,8 @@
       "category": "series",
       "series": "Journey to Star Wars: The Force Awakens - Shattered Empire",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0059.webp"
+      "cover": "assets/comic-covers/bb-com-0059.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0044",
@@ -843,7 +907,8 @@
       "category": "series",
       "series": "Journey to Star Wars: The Force Awakens - Shattered Empire",
       "condition": "Near Mint",
-      "cover": "assets/comic-covers/bb-com-0044.webp"
+      "cover": "assets/comic-covers/bb-com-0044.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0092",
@@ -856,7 +921,8 @@
       "category": "graphic-novel",
       "series": "Teen Titans: Earth One HC / TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0003",
@@ -869,7 +935,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0003.webp"
+      "cover": "assets/comic-covers/bb-com-0003.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0037",
@@ -882,7 +949,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0037.webp"
+      "cover": "assets/comic-covers/bb-com-0037.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0026",
@@ -895,7 +963,8 @@
       "category": "tpb",
       "series": "The Fix",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0026.webp"
+      "cover": "assets/comic-covers/bb-com-0026.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0041",
@@ -908,7 +977,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0041.webp"
+      "cover": "assets/comic-covers/bb-com-0041.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0042",
@@ -921,7 +991,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0042.webp"
+      "cover": "assets/comic-covers/bb-com-0042.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0022",
@@ -934,7 +1005,8 @@
       "category": "tpb",
       "series": "The Old Guard TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0022.webp"
+      "cover": "assets/comic-covers/bb-com-0022.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0091",
@@ -947,7 +1019,8 @@
       "category": "tpb",
       "series": "The Sandman Library",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0001",
@@ -960,7 +1033,8 @@
       "category": "tpb",
       "series": "Transformers: Bumblebee",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0001.webp"
+      "cover": "assets/comic-covers/bb-com-0001.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0075",
@@ -973,7 +1047,8 @@
       "category": "tpb",
       "series": "The Umbrella Academy TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0067",
@@ -986,7 +1061,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0068",
@@ -999,7 +1075,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0069",
@@ -1012,7 +1089,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0070",
@@ -1025,7 +1103,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0071",
@@ -1038,7 +1117,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0073",
@@ -1051,7 +1131,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0072",
@@ -1064,7 +1145,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0074",
@@ -1077,7 +1159,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0066",
@@ -1090,7 +1173,8 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0043",
@@ -1103,7 +1187,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0043.webp"
+      "cover": "assets/comic-covers/bb-com-0043.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0005",
@@ -1116,7 +1201,8 @@
       "category": "tpb",
       "series": "",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0005.webp"
+      "cover": "assets/comic-covers/bb-com-0005.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0002",
@@ -1129,7 +1215,8 @@
       "category": "tpb",
       "series": "Transformers: Revenge of the Fallen: Movie Prequel: Defiance",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0002.webp"
+      "cover": "assets/comic-covers/bb-com-0002.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0019",
@@ -1142,7 +1229,8 @@
       "category": "tpb",
       "series": "Shades of Magic: The Steel Prince TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0019.webp"
+      "cover": "assets/comic-covers/bb-com-0019.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0020",
@@ -1155,7 +1243,8 @@
       "category": "tpb",
       "series": "Shades Of Magic: The Rebel Army TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0020.webp"
+      "cover": "assets/comic-covers/bb-com-0020.webp",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0087",
@@ -1168,7 +1257,8 @@
       "category": "manga",
       "series": "Vampire Knight",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0089",
@@ -1181,7 +1271,8 @@
       "category": "manga",
       "series": "Vampire Knight",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0060",
@@ -1194,7 +1285,8 @@
       "category": "tpb",
       "series": "Wolverine Classic",
       "condition": "",
-      "cover": ""
+      "cover": "",
+      "asking_price": null
     },
     {
       "id": "BB-COM-0016",
@@ -1207,7 +1299,8 @@
       "category": "tpb",
       "series": "Young Justice, Vol. 2 TP",
       "condition": "Very Good",
-      "cover": "assets/comic-covers/bb-com-0016.webp"
+      "cover": "assets/comic-covers/bb-com-0016.webp",
+      "asking_price": null
     }
   ]
 }
