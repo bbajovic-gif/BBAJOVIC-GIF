@@ -8,6 +8,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0033.webp"
     },
@@ -19,6 +21,8 @@
       "publisher": "DC Comics",
       "year": "2020",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Anti Hero TP (DC Comics)",
       "condition": "",
       "cover": ""
     },
@@ -30,6 +34,8 @@
       "publisher": "Hero Comics",
       "year": "2011",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Archie 50 Times An American Icon",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0017.webp"
     },
@@ -41,6 +47,8 @@
       "publisher": "Archie Comic Publications",
       "year": "2022",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Betty & Veronica: Beach Bash TP",
       "condition": "",
       "cover": ""
     },
@@ -52,6 +60,8 @@
       "publisher": "Image Comics",
       "year": "2014",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0031.webp"
     },
@@ -63,6 +73,8 @@
       "publisher": "Image Comics / ShadowLine",
       "year": "2003",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0028.webp"
     },
@@ -74,6 +86,8 @@
       "publisher": "Denpa Books",
       "year": "2021",
       "format": "Manga",
+      "category": "manga",
+      "series": "Canis Dear Mr Rain",
       "condition": "",
       "cover": ""
     },
@@ -85,6 +99,8 @@
       "publisher": "Bella Fe Media",
       "year": "2017",
       "format": "Graphic Novel (Paperback)",
+      "category": "graphic-novel",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0011.webp"
     },
@@ -96,6 +112,8 @@
       "publisher": "Andrews McMeel",
       "year": "2024",
       "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Cat Ninja",
       "condition": "",
       "cover": ""
     },
@@ -107,6 +125,8 @@
       "publisher": "Hodder Children's Books",
       "year": "2012",
       "format": "Graphic Novel (Paperback - UK)",
+      "category": "graphic-novel",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0009.webp"
     },
@@ -118,6 +138,8 @@
       "publisher": "Dark Horse Comics",
       "year": "2019",
       "format": "Comic",
+      "category": "series",
+      "series": "Critical Role: Vox Machina Origins II",
       "condition": "",
       "cover": ""
     },
@@ -129,6 +151,8 @@
       "publisher": "Dark Horse Comics",
       "year": "2019",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Critical Role: Vox Machina Origins II",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0046.webp"
     },
@@ -140,6 +164,8 @@
       "publisher": "Dark Horse Comics",
       "year": "2019",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Critical Role: Vox Machina Origins II",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0058.webp"
     },
@@ -151,6 +177,8 @@
       "publisher": "Dark Horse Comics",
       "year": "2019",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Critical Role: Vox Machina Origins II",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0047.webp"
     },
@@ -162,6 +190,8 @@
       "publisher": "Dark Horse Comics",
       "year": "2020",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Critical Role: Vox Machina Origins II",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0045.webp"
     },
@@ -173,6 +203,8 @@
       "publisher": "CrossGen Comics",
       "year": "2002",
       "format": "Graphic Novel / Anthology",
+      "category": "graphic-novel",
+      "series": "Edge (Crossgen)",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0018.webp"
     },
@@ -184,6 +216,8 @@
       "publisher": "CrossGen Comics",
       "year": "2002",
       "format": "Graphic Novel / Anthology",
+      "category": "graphic-novel",
+      "series": "Forge",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0025.webp"
     },
@@ -195,6 +229,8 @@
       "publisher": "Image Comics",
       "year": "2017",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0038.webp"
     },
@@ -206,6 +242,8 @@
       "publisher": "Image Comics",
       "year": "2016",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Dark Corridor",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0029.webp"
     },
@@ -217,6 +255,8 @@
       "publisher": "Image Comics",
       "year": "2017",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0030.webp"
     },
@@ -228,6 +268,8 @@
       "publisher": "DC Comics",
       "year": "1994",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Death: The High Cost of Living",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0006.webp"
     },
@@ -239,6 +281,8 @@
       "publisher": "DC Comics",
       "year": "1997",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Death: The Time of Your Life",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0007.webp"
     },
@@ -250,6 +294,8 @@
       "publisher": "DC Comics / Vertigo",
       "year": "2008",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0024.webp"
     },
@@ -261,6 +307,8 @@
       "publisher": "Tokyopop",
       "year": "2004",
       "format": "Manga",
+      "category": "manga",
+      "series": "Fruits Basket",
       "condition": "",
       "cover": ""
     },
@@ -272,6 +320,8 @@
       "publisher": "Tokyopop",
       "year": "2005",
       "format": "Manga",
+      "category": "manga",
+      "series": "Fruits Basket",
       "condition": "",
       "cover": ""
     },
@@ -283,6 +333,8 @@
       "publisher": "Mangismo",
       "year": "2005",
       "format": "Manga",
+      "category": "manga",
+      "series": "Gravitation",
       "condition": "",
       "cover": ""
     },
@@ -294,6 +346,8 @@
       "publisher": "IDW Publishing",
       "year": "2017",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Highlander: The American Dream",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0021.webp"
     },
@@ -305,6 +359,8 @@
       "publisher": "Viz Comics",
       "year": "2003",
       "format": "Manga",
+      "category": "manga",
+      "series": "InuYasha",
       "condition": "",
       "cover": ""
     },
@@ -316,6 +372,8 @@
       "publisher": "Viz Comics",
       "year": "2003",
       "format": "Manga",
+      "category": "manga",
+      "series": "InuYasha",
       "condition": "",
       "cover": ""
     },
@@ -327,6 +385,8 @@
       "publisher": "Viz Comics",
       "year": "2004",
       "format": "Manga",
+      "category": "manga",
+      "series": "InuYasha",
       "condition": "",
       "cover": ""
     },
@@ -338,6 +398,8 @@
       "publisher": "Viz Comics",
       "year": "2003",
       "format": "Manga",
+      "category": "manga",
+      "series": "InuYasha",
       "condition": "",
       "cover": ""
     },
@@ -349,6 +411,8 @@
       "publisher": "Archie Comic Publications",
       "year": "2016",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Jughead TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0015.webp"
     },
@@ -360,6 +424,8 @@
       "publisher": "BOOM! Studios / Evil Ink Comics",
       "year": "2010",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0010.webp"
     },
@@ -371,6 +437,8 @@
       "publisher": "Image Comics",
       "year": "2017",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Lazarus (2013) HC / TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0040.webp"
     },
@@ -382,6 +450,8 @@
       "publisher": "Image Comics",
       "year": "2016",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0034.webp"
     },
@@ -393,6 +463,8 @@
       "publisher": "Image Comics",
       "year": "2015",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Lazarus (2013) HC / TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0039.webp"
     },
@@ -404,6 +476,8 @@
       "publisher": "Image Comics",
       "year": "2014",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0035.webp"
     },
@@ -415,6 +489,8 @@
       "publisher": "DC Comics / Vertigo",
       "year": "2017",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0032.webp"
     },
@@ -426,6 +502,8 @@
       "publisher": "Next Manga",
       "year": "",
       "format": "Manga",
+      "category": "manga",
+      "series": "Manga Metamorphosis",
       "condition": "",
       "cover": ""
     },
@@ -437,6 +515,8 @@
       "publisher": "BOOM! Studios",
       "year": "2018",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0036.webp"
     },
@@ -448,6 +528,8 @@
       "publisher": "Graphix",
       "year": "2022",
       "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Miles Morales Stranger Tides",
       "condition": "",
       "cover": ""
     },
@@ -459,6 +541,8 @@
       "publisher": "Action Lab Comics",
       "year": "2016",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Miraculous Origins TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0013.webp"
     },
@@ -470,6 +554,8 @@
       "publisher": "Image Comics",
       "year": "2011",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Morning Glories HC / TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0027.webp"
     },
@@ -481,6 +567,8 @@
       "publisher": "Marvel Comics",
       "year": "2013",
       "format": "Hardcover",
+      "category": "graphic-novel",
+      "series": "Once Upon A Time (Marvel Comics)",
       "condition": "",
       "cover": ""
     },
@@ -492,6 +580,8 @@
       "publisher": "Viz Comics",
       "year": "2021",
       "format": "Manga Paperback",
+      "category": "manga",
+      "series": "One-Punch Man (Viz Comics)",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0012.webp"
     },
@@ -503,6 +593,8 @@
       "publisher": "Image Comics",
       "year": "2015",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Outcast by Kirkman & Azaceta HC / TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0023.webp"
     },
@@ -514,6 +606,8 @@
       "publisher": "Fantagraphics",
       "year": "2011",
       "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Safe Area Gorazde",
       "condition": "",
       "cover": ""
     },
@@ -525,6 +619,8 @@
       "publisher": "Tokyopop",
       "year": "2019",
       "format": "Manga",
+      "category": "manga",
+      "series": "Servant & Lord",
       "condition": "",
       "cover": ""
     },
@@ -536,6 +632,8 @@
       "publisher": "Sublime",
       "year": "2019",
       "format": "Manga",
+      "category": "manga",
+      "series": "Seven Days Monday - Sunday Complete Gn",
       "condition": "",
       "cover": ""
     },
@@ -547,6 +645,8 @@
       "publisher": "Image Comics",
       "year": "2017",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Seven To Eternity HC/TP",
       "condition": "",
       "cover": ""
     },
@@ -558,6 +658,8 @@
       "publisher": "Marvel Comics",
       "year": "2010",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0004.webp"
     },
@@ -569,6 +671,8 @@
       "publisher": "Boom! Studios",
       "year": "2012",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Roger Langridge's Snarked",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0014.webp"
     },
@@ -580,6 +684,8 @@
       "publisher": "Image Comics",
       "year": "2014",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Southern Bastards TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0008.webp"
     },
@@ -591,6 +697,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0050.webp"
     },
@@ -602,6 +710,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0049.webp"
     },
@@ -613,6 +723,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0048.webp"
     },
@@ -624,6 +736,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0051.webp"
     },
@@ -635,6 +749,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0052.webp"
     },
@@ -646,6 +762,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0053.webp"
     },
@@ -657,6 +775,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged - Variant)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0054.webp"
     },
@@ -668,6 +788,8 @@
       "publisher": "Marvel Comics",
       "year": "2016",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0055.webp"
     },
@@ -679,6 +801,8 @@
       "publisher": "Marvel Comics",
       "year": "2016",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0057.webp"
     },
@@ -690,6 +814,8 @@
       "publisher": "Marvel Comics",
       "year": "2016",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Star Wars, Vol. 2 (Marvel)",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0056.webp"
     },
@@ -701,6 +827,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Journey to Star Wars: The Force Awakens - Shattered Empire",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0059.webp"
     },
@@ -712,6 +840,8 @@
       "publisher": "Marvel Comics",
       "year": "2015",
       "format": "Single Issue (Bagged)",
+      "category": "series",
+      "series": "Journey to Star Wars: The Force Awakens - Shattered Empire",
       "condition": "Near Mint",
       "cover": "assets/comic-covers/bb-com-0044.webp"
     },
@@ -723,6 +853,8 @@
       "publisher": "DC Comics",
       "year": "2014",
       "format": "Hardcover",
+      "category": "graphic-novel",
+      "series": "Teen Titans: Earth One HC / TP",
       "condition": "",
       "cover": ""
     },
@@ -734,6 +866,8 @@
       "publisher": "Marvel Comics",
       "year": "2009",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0003.webp"
     },
@@ -745,6 +879,8 @@
       "publisher": "Image Comics / Skybound",
       "year": "2010",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0037.webp"
     },
@@ -756,6 +892,8 @@
       "publisher": "Image Comics",
       "year": "2016",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "The Fix",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0026.webp"
     },
@@ -767,6 +905,8 @@
       "publisher": "BOOM! Studios",
       "year": "2013",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0041.webp"
     },
@@ -778,6 +918,8 @@
       "publisher": "Image Comics / Netflix",
       "year": "2019",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0042.webp"
     },
@@ -789,6 +931,8 @@
       "publisher": "Image Comics",
       "year": "2020",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "The Old Guard TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0022.webp"
     },
@@ -800,6 +944,8 @@
       "publisher": "DC Comics",
       "year": "1992",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Sandman Library",
       "condition": "",
       "cover": ""
     },
@@ -811,6 +957,8 @@
       "publisher": "IDW Publishing",
       "year": "2010",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Transformers: Bumblebee",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0001.webp"
     },
@@ -822,6 +970,8 @@
       "publisher": "Dark Horse Comics",
       "year": "2008",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Umbrella Academy TP",
       "condition": "",
       "cover": ""
     },
@@ -833,6 +983,8 @@
       "publisher": "Image Comics",
       "year": "2011",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -844,6 +996,8 @@
       "publisher": "Image Comics",
       "year": "2012",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -855,6 +1009,8 @@
       "publisher": "Image Comics",
       "year": "2013",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -866,6 +1022,8 @@
       "publisher": "Image Comics",
       "year": "2013",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -877,6 +1035,8 @@
       "publisher": "Image Comics",
       "year": "2014",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -888,6 +1048,8 @@
       "publisher": "Image Comics",
       "year": "2014",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -899,6 +1061,8 @@
       "publisher": "Image Comics",
       "year": "2014",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -910,6 +1074,8 @@
       "publisher": "Image Comics",
       "year": "2015",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -921,6 +1087,8 @@
       "publisher": "Image Comics",
       "year": "2015",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
       "condition": "",
       "cover": ""
     },
@@ -932,6 +1100,8 @@
       "publisher": "Image Comics / Skybound",
       "year": "2014",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0043.webp"
     },
@@ -943,6 +1113,8 @@
       "publisher": "IDW Publishing",
       "year": "2008",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0005.webp"
     },
@@ -954,6 +1126,8 @@
       "publisher": "IDW Publishing",
       "year": "2011",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Transformers: Revenge of the Fallen: Movie Prequel: Defiance",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0002.webp"
     },
@@ -965,6 +1139,8 @@
       "publisher": "Titan Books",
       "year": "2019",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Shades of Magic: The Steel Prince TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0019.webp"
     },
@@ -976,6 +1152,8 @@
       "publisher": "Titan Books",
       "year": "2020",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Shades Of Magic: The Rebel Army TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0020.webp"
     },
@@ -987,6 +1165,8 @@
       "publisher": "Viz Comics",
       "year": "2007",
       "format": "Manga",
+      "category": "manga",
+      "series": "Vampire Knight",
       "condition": "",
       "cover": ""
     },
@@ -998,6 +1178,8 @@
       "publisher": "Viz Comics",
       "year": "2008",
       "format": "Manga",
+      "category": "manga",
+      "series": "Vampire Knight",
       "condition": "",
       "cover": ""
     },
@@ -1009,6 +1191,8 @@
       "publisher": "Marvel Comics",
       "year": "2008",
       "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Wolverine Classic",
       "condition": "",
       "cover": ""
     },
@@ -1020,6 +1204,8 @@
       "publisher": "DC Comics",
       "year": "2012",
       "format": "Trade Paperback (TPB)",
+      "category": "tpb",
+      "series": "Young Justice, Vol. 2 TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0016.webp"
     }
