@@ -35232,6 +35232,1774 @@
         "assets/video-covers/video-vhs-000011-front.jpg",
         "assets/video-covers/video-vhs-000011-back.jpg"
       ]
+    },
+    {
+      "copy_id": "VIDEO:VHS-000012",
+      "slug": "video-vhs-000012",
+      "video_id": "VHS-000012",
+      "title": "Gone with the Wind",
+      "artist": "",
+      "year": "1939",
+      "format": "VHS",
+      "edition": "Deluxe Edition, 2 Part Boxed Set",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "The spoiled daughter of a Georgia plantation owner conducts a tumultuous romance with a cynical profiteer during the American Civil War and Reconstruction Era.",
+      "genres": "Drama | War | Romance",
+      "director": "Victor Fleming",
+      "runtime": "238",
+      "regions": "Region 1",
+      "subtitles": "English (Closed Captioned)",
+      "audio": "",
+      "discs": "2",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1939"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "238"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "8.199999999999999"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "VHS"
+        },
+        {
+          "label": "Edition",
+          "value": "Deluxe Edition, 2 Part Boxed Set"
+        },
+        {
+          "label": "Packaging",
+          "value": "Custom Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "2"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English (Closed Captioned)"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "The spoiled daughter of a Georgia plantation owner conducts a tumultuous romance with a cynical profiteer during the American Civil War and Reconstruction Era."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Drama | War | Romance"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "Victor Fleming"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-vhs-000012-front.jpg",
+      "back": "assets/video-covers/video-vhs-000012-back.jpg",
+      "primary_image": "assets/video-covers/video-vhs-000012-front.jpg",
+      "images": [
+        "assets/video-covers/video-vhs-000012-front.jpg",
+        "assets/video-covers/video-vhs-000012-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000272",
+      "slug": "video-br-000272",
+      "video_id": "BR-000272",
+      "title": "The Simpsons Movie",
+      "artist": "",
+      "year": "2007",
+      "format": "Blu-ray",
+      "edition": "",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "After Homer accidentally pollutes the town's water supply, Springfield is encased in a gigantic dome by the EPA and the Simpsons are declared fugitives.",
+      "genres": "Animation | Comedy | Family",
+      "director": "David Silverman",
+      "runtime": "87",
+      "regions": "Region 1",
+      "subtitles": "",
+      "audio": "",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2007"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "87"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "7.3"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "After Homer accidentally pollutes the town's water supply, Springfield is encased in a gigantic dome by the EPA and the Simpsons are declared fugitives."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Animation | Comedy | Family"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "David Silverman"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000272-front.jpg",
+      "back": "",
+      "primary_image": "assets/video-covers/video-br-000272-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000272-front.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000273",
+      "slug": "video-br-000273",
+      "video_id": "BR-000273",
+      "title": "Planet Earth II",
+      "artist": "",
+      "year": "2017",
+      "format": "Blu-ray",
+      "edition": "",
+      "section": "video",
+      "kind": "TV",
+      "box_contents": [],
+      "overview": "David Attenborough presents a documentary series exploring how animals meet the challenges of surviving in the most iconic habitats on earth.",
+      "genres": "Documentary",
+      "director": "",
+      "runtime": "297",
+      "regions": "Region 1",
+      "subtitles": "English (SDH)",
+      "audio": "DTS-HD Master Audio 5.1 [English]",
+      "discs": "2",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2017"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "297"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "9.4"
+        },
+        {
+          "label": "Country",
+          "value": "UK"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Packaging",
+          "value": "Slip Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "2"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "DTS-HD Master Audio 5.1 [English]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English (SDH)"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000273-front.jpg",
+      "back": "assets/video-covers/video-br-000273-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000273-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000273-front.jpg",
+        "assets/video-covers/video-br-000273-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000274",
+      "slug": "video-br-000274",
+      "video_id": "BR-000274",
+      "title": "Inside Man",
+      "artist": "",
+      "year": "2006",
+      "format": "Blu-ray",
+      "edition": "",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "When an armed, masked gang enter a Manhattan bank, lock the doors and take hostages, the detective assigned to effect their release enters negotiations preoccupied with corruption charges he is facing.",
+      "genres": "Crime | Drama | Thriller",
+      "director": "Spike Lee",
+      "runtime": "129",
+      "regions": "Region 1",
+      "subtitles": "",
+      "audio": "DTS-HD HR 5.1 [English]",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2006"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "129"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "7.6"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "DTS-HD HR 5.1 [English]"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "When an armed, masked gang enter a Manhattan bank, lock the doors and take hostages, the detective assigned to effect their release enters negotiations preoccupied with corruption charges he is facing."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Crime | Drama | Thriller"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "Spike Lee"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000274-front.jpg",
+      "back": "assets/video-covers/video-br-000274-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000274-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000274-front.jpg",
+        "assets/video-covers/video-br-000274-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:DVD-000168",
+      "slug": "video-dvd-000168",
+      "video_id": "DVD-000168",
+      "title": "The Little Mermaid",
+      "artist": "",
+      "year": "1989",
+      "format": "DVD",
+      "edition": "Platinum Edition - 2-Disc Special Edition",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "This colorful adventure tells the story of an impetuous mermaid princess named Ariel who falls in love with the very human Prince Eric and puts everything on the line for the chance to be with him. Memorable songs and characters -- including the villainous sea witch Ursula.",
+      "genres": "Animation | Family | Fantasy",
+      "director": "John Musker | Ron Clements",
+      "runtime": "83",
+      "regions": "Region 1",
+      "subtitles": "English | English (SDH)",
+      "audio": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish]",
+      "discs": "2",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1989"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "83"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "7.6"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "DVD"
+        },
+        {
+          "label": "Edition",
+          "value": "Platinum Edition - 2-Disc Special Edition"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "2"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English | English (SDH)"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "This colorful adventure tells the story of an impetuous mermaid princess named Ariel who falls in love with the very human Prince Eric and puts everything on the line for the chance to be with him. Memorable songs and characters -- including the villainous sea witch Ursula."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Animation | Family | Fantasy"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "John Musker | Ron Clements"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-dvd-000168-front.jpg",
+      "back": "assets/video-covers/video-dvd-000168-back.jpg",
+      "primary_image": "assets/video-covers/video-dvd-000168-front.jpg",
+      "images": [
+        "assets/video-covers/video-dvd-000168-front.jpg",
+        "assets/video-covers/video-dvd-000168-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000275",
+      "slug": "video-br-000275",
+      "video_id": "BR-000275",
+      "title": "WALL·E",
+      "artist": "",
+      "year": "2008",
+      "format": "Blu-ray",
+      "edition": "",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE.",
+      "genres": "Animation | Family | Science Fiction",
+      "director": "Andrew Stanton",
+      "runtime": "98",
+      "regions": "Region A",
+      "subtitles": "English",
+      "audio": "DTS-HD HR 5.1 [English] | DTS-HD Master Audio 5.1 [English]",
+      "discs": "2",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2008"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "98"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "8.4"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Packaging",
+          "value": "HD Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "2"
+        },
+        {
+          "label": "Regions",
+          "value": "Region A"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "DTS-HD HR 5.1 [English] | DTS-HD Master Audio 5.1 [English]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Animation | Family | Science Fiction"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "Andrew Stanton"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000275-front.jpg",
+      "back": "assets/video-covers/video-br-000275-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000275-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000275-front.jpg",
+        "assets/video-covers/video-br-000275-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:DVD-000169",
+      "slug": "video-dvd-000169",
+      "video_id": "DVD-000169",
+      "title": "Peter Pan",
+      "artist": "",
+      "year": "1953",
+      "format": "DVD",
+      "edition": "",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Leaving the safety of their nursery behind, Wendy, Michael and John follow Peter Pan to a magical world where childhood lasts forever. But while in Neverland, the kids must face Captain Hook and foil his attempts to get rid of Peter for good.",
+      "genres": "Adventure | Animation | Family | Fantasy | Musical",
+      "director": "",
+      "runtime": "77",
+      "regions": "Region 1",
+      "subtitles": "English (Closed Captioned)",
+      "audio": "Dolby Digital 5.1 [English] | Dolby Digital Stereo [French] | Dolby Digital Stereo [Spanish] | Dolby Digital 6.1 EX [English]",
+      "discs": "2",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1953"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "77"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "7.2"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "DVD"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "2"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 [English] | Dolby Digital Stereo [French] | Dolby Digital Stereo [Spanish] | Dolby Digital 6.1 EX [English]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English (Closed Captioned)"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-dvd-000169-front.jpg",
+      "back": "assets/video-covers/video-dvd-000169-back.jpg",
+      "primary_image": "assets/video-covers/video-dvd-000169-front.jpg",
+      "images": [
+        "assets/video-covers/video-dvd-000169-front.jpg",
+        "assets/video-covers/video-dvd-000169-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000276",
+      "slug": "video-br-000276",
+      "video_id": "BR-000276",
+      "title": "The Dark Knight Rises",
+      "artist": "",
+      "year": "2012",
+      "format": "Blu-ray",
+      "edition": "Blu-ray & DVD Combo Pack",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+      "genres": "Crime | Thriller",
+      "director": "",
+      "runtime": "164",
+      "regions": "Region 1 | Region A",
+      "subtitles": "English (Closed Captioned) | French | Spanish",
+      "audio": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish] | Dolby Digital Stereo [English] | DTS [English]",
+      "discs": "3",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2012"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "164"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "8.4"
+        },
+        {
+          "label": "Country",
+          "value": "UK"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Edition",
+          "value": "Blu-ray & DVD Combo Pack"
+        },
+        {
+          "label": "Packaging",
+          "value": "Slip Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "3"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1 | Region A"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish] | Dolby Digital Stereo [English] | DTS [English]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English (Closed Captioned) | French | Spanish"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000276-front.jpg",
+      "back": "assets/video-covers/video-br-000276-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000276-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000276-front.jpg",
+        "assets/video-covers/video-br-000276-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000277",
+      "slug": "video-br-000277",
+      "video_id": "BR-000277",
+      "title": "The Dark Knight",
+      "artist": "",
+      "year": "2008",
+      "format": "Blu-ray",
+      "edition": "",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+      "genres": "Crime | Thriller",
+      "director": "",
+      "runtime": "152",
+      "regions": "Region 1",
+      "subtitles": "Dutch | English | Finnish | French | German | Italian | Norwegian | Portuguese | Spanish | Swedish",
+      "audio": "Dolby Digital 5.1 | Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [German] | Dolby Digital 5.1 [Spanish] | Dolby Digital 5.1 [Italian]",
+      "discs": "2",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2008"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "152"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "9.1"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "2"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 | Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [German] | Dolby Digital 5.1 [Spanish] | Dolby Digital 5.1 [Italian]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "Dutch | English | Finnish | French | German | Italian | Norwegian | Portuguese | Spanish | Swedish"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000277-front.jpg",
+      "back": "assets/video-covers/video-br-000277-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000277-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000277-front.jpg",
+        "assets/video-covers/video-br-000277-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000278",
+      "slug": "video-br-000278",
+      "video_id": "BR-000278",
+      "title": "Batman Begins",
+      "artist": "",
+      "year": "2005",
+      "format": "Blu-ray",
+      "edition": "Blu-Ray",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City. Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
+      "genres": "Crime",
+      "director": "",
+      "runtime": "140",
+      "regions": "Region 1 | Region A",
+      "subtitles": "Chinese | English | French | Japanese | Korean | Portuguese | Spanish",
+      "audio": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish] | Dolby Digital 5.1 [Japanese] | Dolby Digital 5.1 [Portuguese]",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2005"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "140"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "8.199999999999999"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Edition",
+          "value": "Blu-Ray"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1 | Region A"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish] | Dolby Digital 5.1 [Japanese] | Dolby Digital 5.1 [Portuguese]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "Chinese | English | French | Japanese | Korean | Portuguese | Spanish"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000278-front.jpg",
+      "back": "assets/video-covers/video-br-000278-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000278-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000278-front.jpg",
+        "assets/video-covers/video-br-000278-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000279",
+      "slug": "video-br-000279",
+      "video_id": "BR-000279",
+      "title": "Crank",
+      "artist": "",
+      "year": "2006",
+      "format": "Blu-ray",
+      "edition": "",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Chev Chelios, a hit man wanting to go straight, lets his latest target slip away. Then he awakes the next morning to a phone call that informs him he has been poisoned and has only an hour to live unless he keeps adrenaline coursing through his body while he searches for an antidote.",
+      "genres": "Action | Crime | Thriller",
+      "director": "",
+      "runtime": "88",
+      "regions": "",
+      "subtitles": "",
+      "audio": "",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2006"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "88"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "6.9"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000279-front.jpg",
+      "back": "",
+      "primary_image": "assets/video-covers/video-br-000279-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000279-front.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:DVD-000170",
+      "slug": "video-dvd-000170",
+      "video_id": "DVD-000170",
+      "title": "The Little Mermaid",
+      "artist": "",
+      "year": "1989",
+      "format": "DVD",
+      "edition": "Platinum Edition - 2-Disc Special Edition",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "This colorful adventure tells the story of an impetuous mermaid princess named Ariel who falls in love with the very human Prince Eric and puts everything on the line for the chance to be with him. Memorable songs and characters -- including the villainous sea witch Ursula.",
+      "genres": "Adventure | Animation | Family | Fantasy | Musical | Romance",
+      "director": "",
+      "runtime": "83",
+      "regions": "Region 1",
+      "subtitles": "English | English (SDH)",
+      "audio": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish]",
+      "discs": "2",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1989"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "83"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "7.6"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "DVD"
+        },
+        {
+          "label": "Edition",
+          "value": "Platinum Edition - 2-Disc Special Edition"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "2"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English | English (SDH)"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-dvd-000170-front.jpg",
+      "back": "assets/video-covers/video-dvd-000170-back.jpg",
+      "primary_image": "assets/video-covers/video-dvd-000170-front.jpg",
+      "images": [
+        "assets/video-covers/video-dvd-000170-front.jpg",
+        "assets/video-covers/video-dvd-000170-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000280",
+      "slug": "video-br-000280",
+      "video_id": "BR-000280",
+      "title": "Inside Man",
+      "artist": "",
+      "year": "2006",
+      "format": "Blu-ray",
+      "edition": "",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "When an armed, masked gang enter a Manhattan bank, lock the doors and take hostages, the detective assigned to effect their release enters negotiations preoccupied with corruption charges he is facing.",
+      "genres": "Crime | Drama | Mystery | Thriller",
+      "director": "",
+      "runtime": "129",
+      "regions": "Region 1",
+      "subtitles": "",
+      "audio": "DTS-HD HR 5.1 [English]",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2006"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "129"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "7.6"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "DTS-HD HR 5.1 [English]"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000280-front.jpg",
+      "back": "assets/video-covers/video-br-000280-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000280-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000280-front.jpg",
+        "assets/video-covers/video-br-000280-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000281",
+      "slug": "video-br-000281",
+      "video_id": "BR-000281",
+      "title": "Alice in Wonderland",
+      "artist": "",
+      "year": "2010",
+      "format": "Blu-ray",
+      "edition": "Blu-ray + DVD + Digital Copy Disc",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Alice, now 19 years old, returns to the whimsical world she first entered as a child and embarks on a journey to discover her true destiny.",
+      "genres": "Family | Fantasy | Adventure",
+      "director": "Tim Burton",
+      "runtime": "108",
+      "regions": "Region 1 | Region Free",
+      "subtitles": "English (SDH) | French | Spanish",
+      "audio": "Dolby Digital 5.1 EX [French] | Dolby Digital 5.1 EX [Spanish]",
+      "discs": "3",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2010"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "108"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "6.4"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Edition",
+          "value": "Blu-ray + DVD + Digital Copy Disc"
+        },
+        {
+          "label": "Packaging",
+          "value": "HD Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "3"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1 | Region Free"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 EX [French] | Dolby Digital 5.1 EX [Spanish]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English (SDH) | French | Spanish"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "Alice, now 19 years old, returns to the whimsical world she first entered as a child and embarks on a journey to discover her true destiny."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Family | Fantasy | Adventure"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "Tim Burton"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000281-front.jpg",
+      "back": "assets/video-covers/video-br-000281-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000281-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000281-front.jpg",
+        "assets/video-covers/video-br-000281-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:VHS-000013",
+      "slug": "video-vhs-000013",
+      "video_id": "VHS-000013",
+      "title": "Aladdin and the King of Thieves",
+      "artist": "",
+      "year": "1996",
+      "format": "VHS",
+      "edition": "Walt Disney",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Legendary secrets are revealed as Aladdin and his friends—Jasmine, Abu, Carpet and, of course, the always entertaining Genie—face all sorts of terrifying threats and make some exciting last-minute escapes pursuing the King Of Thieves and his villainous crew.",
+      "genres": "Adventure | Animation | Family",
+      "director": "Tad Stones",
+      "runtime": "81",
+      "regions": "Region 1",
+      "subtitles": "English (Closed Captioned)",
+      "audio": "Stereo [English]",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1996"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "81"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "6.3"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "VHS"
+        },
+        {
+          "label": "Edition",
+          "value": "Walt Disney"
+        },
+        {
+          "label": "Packaging",
+          "value": "Clamshell"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Stereo [English]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English (Closed Captioned)"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "Legendary secrets are revealed as Aladdin and his friends—Jasmine, Abu, Carpet and, of course, the always entertaining Genie—face all sorts of terrifying threats and make some exciting last-minute escapes pursuing the King Of Thieves and his villainous crew."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Adventure | Animation | Family"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "Tad Stones"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-vhs-000013-front.jpg",
+      "back": "assets/video-covers/video-vhs-000013-back.jpg",
+      "primary_image": "assets/video-covers/video-vhs-000013-front.jpg",
+      "images": [
+        "assets/video-covers/video-vhs-000013-front.jpg",
+        "assets/video-covers/video-vhs-000013-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:VHS-000014",
+      "slug": "video-vhs-000014",
+      "video_id": "VHS-000014",
+      "title": "Aladdin",
+      "artist": "",
+      "year": "1992",
+      "format": "VHS",
+      "edition": "Walt Disney: The Classics",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "In the boorish city of Agrabah, kind-hearted street urchin Aladdin and Princess Jasmine fall in love, although she can only marry a prince. He and power-hungry Grand Vizier Jafar vie for a magic lamp that can fulfill their wishes.",
+      "genres": "Adventure | Animation | Comedy | Family | Fantasy | Musical | Romance",
+      "director": "",
+      "runtime": "90",
+      "regions": "Region 1",
+      "subtitles": "English (Closed Captioned)",
+      "audio": "Dolby Surround [English]",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1992"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "90"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "8"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "VHS"
+        },
+        {
+          "label": "Edition",
+          "value": "Walt Disney: The Classics"
+        },
+        {
+          "label": "Packaging",
+          "value": "Clamshell"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Surround [English]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English (Closed Captioned)"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-vhs-000014-front.jpg",
+      "back": "assets/video-covers/video-vhs-000014-back.jpg",
+      "primary_image": "assets/video-covers/video-vhs-000014-front.jpg",
+      "images": [
+        "assets/video-covers/video-vhs-000014-front.jpg",
+        "assets/video-covers/video-vhs-000014-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:VHS-000015",
+      "slug": "video-vhs-000015",
+      "video_id": "VHS-000015",
+      "title": "Toy Story",
+      "artist": "",
+      "year": "1995",
+      "format": "VHS",
+      "edition": "Walt Disney",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+      "genres": "Adventure | Animation | Comedy | Family | Fantasy",
+      "director": "",
+      "runtime": "81",
+      "regions": "",
+      "subtitles": "",
+      "audio": "",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1995"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "81"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "8.300000000000001"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "VHS"
+        },
+        {
+          "label": "Edition",
+          "value": "Walt Disney"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-vhs-000015-front.jpg",
+      "back": "assets/video-covers/video-vhs-000015-back.jpg",
+      "primary_image": "assets/video-covers/video-vhs-000015-front.jpg",
+      "images": [
+        "assets/video-covers/video-vhs-000015-front.jpg",
+        "assets/video-covers/video-vhs-000015-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:VHS-000016",
+      "slug": "video-vhs-000016",
+      "video_id": "VHS-000016",
+      "title": "The Adventures of Pinocchio",
+      "artist": "",
+      "year": "1996",
+      "format": "VHS",
+      "edition": "",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "One of puppet-maker Geppetto's creations comes magically to life. This puppet, Pinocchio, has one major desire and that is to become a real boy someday. In order to accomplish this goal he has to learn to act responsibly. This film shows you the adventures on which he learns valuable lessons.",
+      "genres": "Adventure | Drama | Family | Fantasy | Musical",
+      "director": "",
+      "runtime": "96",
+      "regions": "",
+      "subtitles": "",
+      "audio": "",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1996"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "96"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "5.3"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "VHS"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-vhs-000016-front.jpg",
+      "back": "",
+      "primary_image": "assets/video-covers/video-vhs-000016-front.jpg",
+      "images": [
+        "assets/video-covers/video-vhs-000016-front.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:VHS-000017",
+      "slug": "video-vhs-000017",
+      "video_id": "VHS-000017",
+      "title": "Pocahontas",
+      "artist": "",
+      "year": "1995",
+      "format": "VHS",
+      "edition": "Disney Masterpiece Collection",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "Pocahontas, daughter of a Native American tribe chief, falls in love with an English soldier as colonists invade 17th century Virginia.",
+      "genres": "Adventure | Animation | Family | Romance",
+      "director": "Mike Gabriel | Eric Goldberg",
+      "runtime": "81",
+      "regions": "Region 1",
+      "subtitles": "English | English (Closed Captioned)",
+      "audio": "Dolby Digital Surround [English]",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "1995"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "81"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "6.7"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "VHS"
+        },
+        {
+          "label": "Edition",
+          "value": "Disney Masterpiece Collection"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital Surround [English]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English | English (Closed Captioned)"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "Pocahontas, daughter of a Native American tribe chief, falls in love with an English soldier as colonists invade 17th century Virginia."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Adventure | Animation | Family | Romance"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "Mike Gabriel | Eric Goldberg"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-vhs-000017-front.jpg",
+      "back": "assets/video-covers/video-vhs-000017-back.jpg",
+      "primary_image": "assets/video-covers/video-vhs-000017-front.jpg",
+      "images": [
+        "assets/video-covers/video-vhs-000017-front.jpg",
+        "assets/video-covers/video-vhs-000017-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000282",
+      "slug": "video-br-000282",
+      "video_id": "BR-000282",
+      "title": "Mission: Impossible II",
+      "artist": "",
+      "year": "2000",
+      "format": "Blu-ray",
+      "edition": "Blu-Ray Edition",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "With computer genius Luther Stickell at his side and a beautiful thief on his mind, agent Ethan Hunt races across Australia and Spain to stop a former IMF agent from unleashing a genetically engineered biological weapon called Chimera. This mission, should Hunt choose to accept it, plunges him into the center of an international crisis of terrifying magnitude.",
+      "genres": "Adventure | Action | Thriller",
+      "director": "John Woo",
+      "runtime": "123",
+      "regions": "Region 1",
+      "subtitles": "English | French | Spanish",
+      "audio": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish]",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2000"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "123"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "6.1"
+        },
+        {
+          "label": "Country",
+          "value": "USA"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Edition",
+          "value": "Blu-Ray Edition"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English | French | Spanish"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "With computer genius Luther Stickell at his side and a beautiful thief on his mind, agent Ethan Hunt races across Australia and Spain to stop a former IMF agent from unleashing a genetically engineered biological weapon called Chimera. This mission, should Hunt choose to accept it, plunges him into the center of an international crisis of terrifying magnitude."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Adventure | Action | Thriller"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "John Woo"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000282-front.jpg",
+      "back": "assets/video-covers/video-br-000282-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000282-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000282-front.jpg",
+        "assets/video-covers/video-br-000282-back.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000283",
+      "slug": "video-br-000283",
+      "video_id": "BR-000283",
+      "title": "Oceans",
+      "artist": "",
+      "year": "2008",
+      "format": "Blu-ray",
+      "edition": "2 Disc Blu-Ray and DVD",
+      "section": "video",
+      "kind": "Film",
+      "box_contents": [],
+      "overview": "An ecological drama/documentary, filmed throughout the globe. Part thriller, part meditation on the vanishing wonders of the sub-aquatic world.",
+      "genres": "Documentary | Family | Drama",
+      "director": "Jacques Perrin",
+      "runtime": "104",
+      "regions": "Region 1",
+      "subtitles": "English | French | Spanish",
+      "audio": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish] | DTS [English] | DTS-HD HR 5.1 [English]",
+      "discs": "2",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2008"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "84"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "7.7"
+        },
+        {
+          "label": "Country",
+          "value": "France"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Edition",
+          "value": "2 Disc Blu-Ray and DVD"
+        },
+        {
+          "label": "Packaging",
+          "value": "Keep Case"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "2"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "Audio Tracks",
+          "value": "Dolby Digital 5.1 [English] | Dolby Digital 5.1 [French] | Dolby Digital 5.1 [Spanish] | DTS [English] | DTS-HD HR 5.1 [English]"
+        },
+        {
+          "label": "Subtitles",
+          "value": "English | French | Spanish"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "An ecological drama/documentary, filmed throughout the globe. Part thriller, part meditation on the vanishing wonders of the sub-aquatic world."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Documentary | Family | Drama"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "Jacques Perrin"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000283-front.jpg",
+      "back": "",
+      "primary_image": "assets/video-covers/video-br-000283-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000283-front.jpg"
+      ]
+    },
+    {
+      "copy_id": "VIDEO:BR-000284",
+      "slug": "video-br-000284",
+      "video_id": "BR-000284",
+      "title": "Blue Planet II",
+      "artist": "",
+      "year": "2018",
+      "format": "Blu-ray",
+      "edition": "",
+      "section": "video",
+      "kind": "TV",
+      "box_contents": [],
+      "overview": "There is nowhere more powerful and unforgiving yet more beautiful and compelling than the ocean. Join us and explore the greatest yet least known parts of our planet.",
+      "genres": "Documentary | Family",
+      "director": "Alastair Fothergill",
+      "runtime": "60",
+      "regions": "Region 1",
+      "subtitles": "",
+      "audio": "",
+      "discs": "1",
+      "condition": "",
+      "status": "COLLECTION",
+      "can_buy": false,
+      "asking_price": null,
+      "on_promotion": false,
+      "detail_fields": [
+        {
+          "label": "Release Year",
+          "value": "2018"
+        },
+        {
+          "label": "Runtime Minutes",
+          "value": "364"
+        },
+        {
+          "label": "IMDb Rating",
+          "value": "9.300000000000001"
+        },
+        {
+          "label": "Country",
+          "value": "UK"
+        },
+        {
+          "label": "Format",
+          "value": "Blu-ray"
+        },
+        {
+          "label": "Number of Discs",
+          "value": "1"
+        },
+        {
+          "label": "Regions",
+          "value": "Region 1"
+        },
+        {
+          "label": "TMDB Overview",
+          "value": "There is nowhere more powerful and unforgiving yet more beautiful and compelling than the ocean. Join us and explore the greatest yet least known parts of our planet."
+        },
+        {
+          "label": "TMDB Genres",
+          "value": "Documentary | Family"
+        },
+        {
+          "label": "TMDB Director",
+          "value": "Alastair Fothergill"
+        }
+      ],
+      "show_box_contents": true,
+      "front": "assets/video-covers/video-br-000284-front.jpg",
+      "back": "assets/video-covers/video-br-000284-back.jpg",
+      "primary_image": "assets/video-covers/video-br-000284-front.jpg",
+      "images": [
+        "assets/video-covers/video-br-000284-front.jpg",
+        "assets/video-covers/video-br-000284-back.jpg"
+      ]
     }
   ]
 }

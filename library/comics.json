@@ -1,6 +1,20 @@
 {
   "records": [
     {
+      "id": "BB-COM-0108",
+      "title": "Alex Rider: Eagle Strike",
+      "issue": "",
+      "variant": "",
+      "publisher": "Candlewick Press",
+      "year": "2017",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Alex Rider: Eagle Strike",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0108.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0033",
       "title": "All-New Hawkeye",
       "issue": "Volume 1: Wunderkammer",
@@ -25,7 +39,21 @@
       "category": "tpb",
       "series": "Anti Hero TP (DC Comics)",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0088.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0099",
+      "title": "Anya's Ghost",
+      "issue": "",
+      "variant": "",
+      "publisher": "First Second Books",
+      "year": "2011",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Anya's Ghost",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0099.webp",
       "asking_price": null
     },
     {
@@ -43,6 +71,20 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0122",
+      "title": "Backpack Marvels",
+      "issue": "#3",
+      "variant": "",
+      "publisher": "Marvel Comics",
+      "year": "2000",
+      "format": "Digest",
+      "category": "series",
+      "series": "Backpack Marvels",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0122.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0078",
       "title": "Betty & Veronica: Beach Bash TP",
       "issue": "",
@@ -53,7 +95,7 @@
       "category": "tpb",
       "series": "Betty & Veronica: Beach Bash TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0078.webp",
       "asking_price": null
     },
     {
@@ -85,6 +127,34 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0098",
+      "title": "Candy Color Paradox",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Sublime",
+      "year": "2019",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Candy Color Paradox",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0098.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0097",
+      "title": "Candy Color Paradox",
+      "issue": "#3",
+      "variant": "",
+      "publisher": "Sublime",
+      "year": "2020",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Candy Color Paradox",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0097.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0062",
       "title": "Canis Dear Mr Rain",
       "issue": "",
@@ -95,7 +165,7 @@
       "category": "manga",
       "series": "Canis Dear Mr Rain",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0062.webp",
       "asking_price": null
     },
     {
@@ -123,7 +193,7 @@
       "category": "graphic-novel",
       "series": "Cat Ninja",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0083.webp",
       "asking_price": null
     },
     {
@@ -141,17 +211,31 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0128",
+      "title": "Cleopatra In Space",
+      "issue": "#2 GN",
+      "variant": "GN",
+      "publisher": "Graphix",
+      "year": "2015",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Cleopatra In Space",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0128.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0061",
       "title": "Critical Role: Vox Machina Origins II",
       "issue": "#1A",
       "variant": "A",
       "publisher": "Dark Horse Comics",
       "year": "2019",
-      "format": "Comic",
+      "format": "Single Issue",
       "category": "series",
       "series": "Critical Role: Vox Machina Origins II",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0061.webp",
       "asking_price": null
     },
     {
@@ -239,6 +323,34 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0109",
+      "title": "Crowded TP",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Image Comics",
+      "year": "2019",
+      "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Crowded TP",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0109.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0110",
+      "title": "Crowded TP",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Image Comics",
+      "year": "2019",
+      "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Crowded TP",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0110.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0038",
       "title": "Curse Words",
       "issue": "Volume One: The Devil's Devil",
@@ -309,6 +421,20 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0123",
+      "title": "Dragon Ball Super",
+      "issue": "#5",
+      "variant": "",
+      "publisher": "Viz Comics",
+      "year": "2019",
+      "format": "Manga",
+      "category": "manga",
+      "series": "Dragon Ball Super",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0123.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0024",
       "title": "Faker",
       "issue": "Collected Limited Series",
@@ -323,6 +449,20 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0127",
+      "title": "For Better or For Worse",
+      "issue": "",
+      "variant": "",
+      "publisher": "Andrews McMeel",
+      "year": "1989",
+      "format": "Magazine",
+      "category": "magazine",
+      "series": "For Better or For Worse",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0127.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0080",
       "title": "Fruits Basket",
       "issue": "#1",
@@ -333,7 +473,7 @@
       "category": "manga",
       "series": "Fruits Basket",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0080.webp",
       "asking_price": null
     },
     {
@@ -347,7 +487,7 @@
       "category": "manga",
       "series": "Fruits Basket",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0077.webp",
       "asking_price": null
     },
     {
@@ -361,7 +501,77 @@
       "category": "manga",
       "series": "Gravitation",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0090.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0114",
+      "title": "Heavy Metal (Volume 10) (1986)",
+      "issue": "#4B",
+      "variant": "Newsstand Edition",
+      "publisher": "Heavy Metal Publications",
+      "year": "1987",
+      "format": "Magazine",
+      "category": "magazine",
+      "series": "Heavy Metal (Volume 10) (1986)",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0114.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0113",
+      "title": "Heavy Metal (Volume 11) (1987)",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Heavy Metal Publications",
+      "year": "1987",
+      "format": "Magazine",
+      "category": "magazine",
+      "series": "Heavy Metal (Volume 11) (1987)",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0113.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0121",
+      "title": "Heavy Metal (Volume 11) (1987)",
+      "issue": "#2",
+      "variant": "",
+      "publisher": "Heavy Metal Publications",
+      "year": "1987",
+      "format": "Magazine",
+      "category": "magazine",
+      "series": "Heavy Metal (Volume 11) (1987)",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0121.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0120",
+      "title": "Heavy Metal (Volume 11) (1987)",
+      "issue": "#3",
+      "variant": "",
+      "publisher": "Heavy Metal Publications",
+      "year": "1987",
+      "format": "Magazine",
+      "category": "magazine",
+      "series": "Heavy Metal (Volume 11) (1987)",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0120.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0112",
+      "title": "Heavy Metal (Volume 15) (1991)",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Heavy Metal Publications",
+      "year": "1991",
+      "format": "Magazine",
+      "category": "magazine",
+      "series": "Heavy Metal (Volume 15) (1991)",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0112.webp",
       "asking_price": null
     },
     {
@@ -379,6 +589,20 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0100",
+      "title": "Himouto Umari Chan",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Seven Seas",
+      "year": "2018",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Himouto Umari Chan",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0100.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0081",
       "title": "InuYasha",
       "issue": "#13",
@@ -389,7 +613,7 @@
       "category": "manga",
       "series": "InuYasha",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0081.webp",
       "asking_price": null
     },
     {
@@ -403,7 +627,7 @@
       "category": "manga",
       "series": "InuYasha",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0086.webp",
       "asking_price": null
     },
     {
@@ -417,7 +641,7 @@
       "category": "manga",
       "series": "InuYasha",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0085.webp",
       "asking_price": null
     },
     {
@@ -431,7 +655,7 @@
       "category": "manga",
       "series": "InuYasha",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0082.webp",
       "asking_price": null
     },
     {
@@ -446,6 +670,20 @@
       "series": "Jughead TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0015.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0111",
+      "title": "Kill Audio",
+      "issue": "#TP",
+      "variant": "TP",
+      "publisher": "Boom! Studios",
+      "year": "2010",
+      "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Kill Audio",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0111.webp",
       "asking_price": null
     },
     {
@@ -519,6 +757,20 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0096",
+      "title": "Love In Limbo",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Sublime",
+      "year": "2019",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Love In Limbo",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0096.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0032",
       "title": "Lucifer",
       "issue": "Volume 2: Father Lucifer",
@@ -533,6 +785,48 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0094",
+      "title": "Mad's Vastly Overrated Al Jaffee",
+      "issue": "#8561",
+      "variant": "",
+      "publisher": "Warner Books",
+      "year": "1983",
+      "format": "Squarebound",
+      "category": "series",
+      "series": "Mad's Vastly Overrated Al Jaffee",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0094.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0119",
+      "title": "MAD: Special Collector's Edition",
+      "issue": "",
+      "variant": "",
+      "publisher": "E.C. (Educational Comics)",
+      "year": "2014",
+      "format": "Magazine",
+      "category": "magazine",
+      "series": "MAD: Special Collector's Edition",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0119.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0118",
+      "title": "Manga Messiah",
+      "issue": "",
+      "variant": "",
+      "publisher": "Next Manga",
+      "year": "",
+      "format": "Manga",
+      "category": "manga",
+      "series": "Manga Messiah",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0118.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0079",
       "title": "Manga Metamorphosis",
       "issue": "",
@@ -543,7 +837,7 @@
       "category": "manga",
       "series": "Manga Metamorphosis",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0079.webp",
       "asking_price": null
     },
     {
@@ -571,7 +865,7 @@
       "category": "graphic-novel",
       "series": "Miles Morales Stranger Tides",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0084.webp",
       "asking_price": null
     },
     {
@@ -603,6 +897,62 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0125",
+      "title": "My Hero Academia",
+      "issue": "#28",
+      "variant": "",
+      "publisher": "Viz Comics",
+      "year": "2021",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "My Hero Academia",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0125.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0103",
+      "title": "My Hero Academia",
+      "issue": "#3",
+      "variant": "",
+      "publisher": "Viz Comics",
+      "year": "2016",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "My Hero Academia",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0103.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0124",
+      "title": "My Hero Academia",
+      "issue": "#30",
+      "variant": "",
+      "publisher": "Viz Comics",
+      "year": "2022",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "My Hero Academia",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0124.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0117",
+      "title": "Naruto Official Fanbook",
+      "issue": "",
+      "variant": "",
+      "publisher": "Viz Comics",
+      "year": "2008",
+      "format": "Manga",
+      "category": "manga",
+      "series": "Naruto Official Fanbook",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0117.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0076",
       "title": "Once Upon A Time (Marvel Comics)",
       "issue": "#HC",
@@ -613,7 +963,7 @@
       "category": "graphic-novel",
       "series": "Once Upon A Time (Marvel Comics)",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0076.webp",
       "asking_price": null
     },
     {
@@ -645,6 +995,76 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0126",
+      "title": "Princeless, Vol. 1",
+      "issue": "#1",
+      "variant": "New Printing",
+      "publisher": "Action Lab Comics",
+      "year": "2014",
+      "format": "Comic",
+      "category": "series",
+      "series": "Princeless, Vol. 1",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0126.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0105",
+      "title": "Princeless, Vol. 1",
+      "issue": "#TP-2",
+      "variant": "TP-2",
+      "publisher": "Action Lab Comics",
+      "year": "2013",
+      "format": "Comic",
+      "category": "series",
+      "series": "Princeless, Vol. 1",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0105.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0102",
+      "title": "Princeless, Vol. 1",
+      "issue": "#TP-3",
+      "variant": "TP-3",
+      "publisher": "Action Lab Comics",
+      "year": "2015",
+      "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Princeless, Vol. 1",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0102.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0106",
+      "title": "Princeless, Vol. 1",
+      "issue": "#TP-4",
+      "variant": "Be Yourself",
+      "publisher": "Action Lab Comics",
+      "year": "2015",
+      "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Princeless, Vol. 1",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0106.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0101",
+      "title": "Princeless, Vol. 2",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Action Lab Comics",
+      "year": "2013",
+      "format": "Comic",
+      "category": "series",
+      "series": "Princeless, Vol. 2",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0101.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0065",
       "title": "Safe Area Gorazde",
       "issue": "#1 HC",
@@ -655,7 +1075,7 @@
       "category": "graphic-novel",
       "series": "Safe Area Gorazde",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0065.webp",
       "asking_price": null
     },
     {
@@ -669,7 +1089,7 @@
       "category": "manga",
       "series": "Servant & Lord",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0063.webp",
       "asking_price": null
     },
     {
@@ -683,7 +1103,7 @@
       "category": "manga",
       "series": "Seven Days Monday - Sunday Complete Gn",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0064.webp",
       "asking_price": null
     },
     {
@@ -697,7 +1117,7 @@
       "category": "tpb",
       "series": "Seven To Eternity HC/TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0093.webp",
       "asking_price": null
     },
     {
@@ -921,7 +1341,21 @@
       "category": "graphic-novel",
       "series": "Teen Titans: Earth One HC / TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0092.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0095",
+      "title": "Ten Count",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Sublime",
+      "year": "2016",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "Ten Count",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0095.webp",
       "asking_price": null
     },
     {
@@ -1009,6 +1443,20 @@
       "asking_price": null
     },
     {
+      "id": "BB-COM-0104",
+      "title": "The Outside Circle",
+      "issue": "",
+      "variant": "",
+      "publisher": "Hoarse and Buggy Productions",
+      "year": "2015",
+      "format": "Graphic Novel",
+      "category": "graphic-novel",
+      "series": "The Outside Circle",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0104.webp",
+      "asking_price": null
+    },
+    {
       "id": "BB-COM-0091",
       "title": "The Sandman Library",
       "issue": "#6",
@@ -1019,7 +1467,7 @@
       "category": "tpb",
       "series": "The Sandman Library",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0091.webp",
       "asking_price": null
     },
     {
@@ -1047,7 +1495,7 @@
       "category": "tpb",
       "series": "The Umbrella Academy TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0075.webp",
       "asking_price": null
     },
     {
@@ -1061,7 +1509,35 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0067.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0115",
+      "title": "The Walking Dead TP",
+      "issue": "#15A",
+      "variant": "A",
+      "publisher": "Image Comics",
+      "year": "2011",
+      "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0115.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0116",
+      "title": "The Walking Dead TP",
+      "issue": "#15A",
+      "variant": "A",
+      "publisher": "Image Comics",
+      "year": "2011",
+      "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "The Walking Dead TP",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0116.webp",
       "asking_price": null
     },
     {
@@ -1075,7 +1551,7 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0068.webp",
       "asking_price": null
     },
     {
@@ -1089,7 +1565,7 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0069.webp",
       "asking_price": null
     },
     {
@@ -1103,7 +1579,7 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0070.webp",
       "asking_price": null
     },
     {
@@ -1117,7 +1593,7 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0071.webp",
       "asking_price": null
     },
     {
@@ -1131,7 +1607,7 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0073.webp",
       "asking_price": null
     },
     {
@@ -1145,7 +1621,7 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0072.webp",
       "asking_price": null
     },
     {
@@ -1159,7 +1635,7 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0074.webp",
       "asking_price": null
     },
     {
@@ -1173,7 +1649,7 @@
       "category": "tpb",
       "series": "The Walking Dead TP",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0066.webp",
       "asking_price": null
     },
     {
@@ -1257,7 +1733,7 @@
       "category": "manga",
       "series": "Vampire Knight",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0087.webp",
       "asking_price": null
     },
     {
@@ -1271,7 +1747,7 @@
       "category": "manga",
       "series": "Vampire Knight",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0089.webp",
       "asking_price": null
     },
     {
@@ -1285,7 +1761,7 @@
       "category": "tpb",
       "series": "Wolverine Classic",
       "condition": "",
-      "cover": "",
+      "cover": "assets/comic-covers/bb-com-0060.webp",
       "asking_price": null
     },
     {
@@ -1300,6 +1776,20 @@
       "series": "Young Justice, Vol. 2 TP",
       "condition": "Very Good",
       "cover": "assets/comic-covers/bb-com-0016.webp",
+      "asking_price": null
+    },
+    {
+      "id": "BB-COM-0107",
+      "title": "Zodiac Starforce TP",
+      "issue": "#1",
+      "variant": "",
+      "publisher": "Dark Horse Comics",
+      "year": "2016",
+      "format": "Trade Paperback",
+      "category": "tpb",
+      "series": "Zodiac Starforce TP",
+      "condition": "",
+      "cover": "assets/comic-covers/bb-com-0107.webp",
       "asking_price": null
     }
   ]
