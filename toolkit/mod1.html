@@ -4,11 +4,11 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="MOD1 Import &amp; Reconcile for Discogs Toolkit V1.0. Import a downloaded Discogs CSV or connect directly through the Discogs API, compare it with the master collection, review differences and apply controlled updates." name="description"/>
-<title>MOD1 — Import &amp; Reconcile | Discogs Toolkit V1.0</title>
+<meta content="Compare Discogs data or a CLZ XML export with saved copies and decide what to add or update." name="description"/>
+<title>MOD1 — Import &amp; Reconcile | Discogs Toolkit v2</title>
 <link href="assets/css/toolkit.css?v=20261008-callout-fix" rel="stylesheet"/>
-</head>
-<body class="mod-page">
+<link href="assets/css/v2.css" rel="stylesheet"/></head>
+<body class="v2">
 <header class="site-header">
 <div class="product-bar">
 <div class="container product-nav">
@@ -16,126 +16,37 @@
 <span class="bb-mark">BB</span><span class="bb-name"><strong>BBaya</strong><i>.net</i></span>
 </a>
 <div aria-hidden="true" class="toolkit-divider"></div>
-<div class="product-title">DISCOGS TOOLKIT <span>V1.0</span></div>
+<div class="product-title">DISCOGS TOOLKIT <span>v2</span></div>
 <button aria-expanded="false" aria-label="Toggle Toolkit navigation" class="product-menu-toggle">☰</button>
 <nav aria-label="Toolkit navigation" class="product-links">
-<a href="index.html">Overview</a><a href="for-sellers.html">For Sellers</a><a class="active" href="modules.html">Modules</a><a href="workflow.html">Workflow</a><a href="automation.html">Automation</a><a href="storefront.html">Storefront</a><a href="screenshots.html">Screenshots</a><a href="documentation.html">Documentation</a>
+<a href="index.html">Overview</a><a href="for-sellers.html">For Sellers</a><a class="active" href="modules.html">Modules &amp; Tools</a><a href="workflow.html">Workflow</a><a href="automation.html">Automation</a><a href="storefront.html">Storefront</a><a href="screenshots.html">Screenshots</a><a href="documentation.html">Documentation</a>
 </nav>
 <a class="btn btn-primary btn-small" href="contact.html">Request access →</a>
 </div>
 </div>
 </header>
-<main>
-<section class="mod1-hero">
-<div class="container">
-<a class="mod-back" href="modules.html">← Back to all modules</a>
-<div class="mod1-intro">
-<div class="mod1-copy">
-<p class="mod-number">MOD1</p>
-<h1 class="mod-name">Import &amp; Reconcile</h1>
-<p class="mod-tagline">Build a reliable master collection from the very first step.</p>
-<p class="mod-description">MOD1 imports your Discogs collection either from a <strong>downloaded Discogs CSV export</strong> or <strong>directly through the Discogs API</strong>. It compares that source with the local master collection, identifies differences, and lets you decide exactly what should change.</p>
-<ul class="mod-keypoints">
-<li>Import a downloaded Discogs collection CSV</li>
-<li>Load collection data directly through the Discogs API</li>
-<li>Detect new, changed, missing and review-required records</li>
-<li>Apply controlled repairs without overwriting trusted local data</li>
-</ul>
-</div>
-<div aria-label="Annotated MOD1 Reconciliation Cockpit screenshot" class="mod1-stage">
-<div class="mod1-main-shot"><img alt="Actual MOD1 Reconciliation Cockpit comparing master collection, Discogs export and detected issues" src="assets/screenshots/toolkit_mod1.jpg"/></div>
-<div class="feature-callout callout-import"><strong>Downloaded CSV</strong><span>Load the collection export downloaded from your Discogs account.</span></div>
-<div class="feature-callout callout-api"><strong>Direct Discogs API</strong><span>Connect and retrieve the latest collection data without manually opening the CSV.</span></div>
-<div class="feature-callout callout-compare"><strong>Side-by-side comparison</strong><span>Master and Discogs data remain visible together for quick verification.</span></div>
-<div class="feature-callout callout-issues"><strong>Issues panel</strong><span>See clean, changed and review-required records at a glance.</span></div>
-<div class="feature-callout callout-save"><strong>Controlled save &amp; sync</strong><span>Repair selected fields, save the master and synchronize only when ready.</span></div>
-</div>
-</div>
-</div>
-</section>
-<section class="import-paths">
-<div class="container">
-<div class="import-paths-head">
-<p class="eyebrow">Two ways to begin</p>
-<h2>Choose the import path that fits your workflow.</h2>
-<p>Both methods feed the same reconciliation engine and produce the same controlled comparison against your master collection.</p>
-</div>
-<div class="import-choice-grid">
-<article class="import-choice orange-glow">
-<div class="import-choice-icon">⇩</div>
-<h3>Discogs CSV Import</h3>
-<p>Download the collection export from Discogs, then load the file into MOD1.</p>
-<ul>
-<li>Works with an exported Discogs collection file</li>
-<li>Ideal for manual checkpoints and archived snapshots</li>
-<li>Easy to inspect before reconciliation begins</li>
-</ul>
-</article>
-<div class="choice-or">OR</div>
-<article class="import-choice">
-<div class="import-choice-icon">API</div>
-<h3>Direct Discogs API</h3>
-<p>Connect to the Discogs account and retrieve current collection information directly.</p>
-<ul>
-<li>Avoids downloading a new CSV for every comparison</li>
-<li>Uses the latest data available from the account</li>
-<li>Feeds directly into the same review and repair workflow</li>
-</ul>
-</article>
-</div>
-</div>
-</section>
-<section class="mod1-details">
-<div class="container">
-<article class="detail-scene">
-<div class="detail-visual detail-crop"><img alt="Master and Discogs export tables in MOD1" src="assets/screenshots/toolkit_mod1.jpg"/></div>
-<div class="detail-text">
-<span class="detail-label">Compare</span>
-<h2>Master and Discogs data, visible together.</h2>
-<p>MOD1 aligns the local master with the incoming Discogs data so changed folders, fields, inventory state and other differences can be reviewed in context rather than accepted blindly.</p>
-<div class="detail-pills"><span class="detail-pill">MASTER</span><span class="detail-pill">EXPORT</span><span class="detail-pill">DIFFS</span><span class="detail-pill">REVIEW</span></div>
-</div>
-</article>
-<article class="detail-scene reverse">
-<div class="detail-text">
-<span class="detail-label">Decide</span>
-<h2>Repair only what you approve.</h2>
-<p>Use targeted repair actions for folder names or selected fields, promote genuinely new records, and leave clean records untouched. The workflow is designed to protect local work while still keeping Discogs information current.</p>
-<div class="detail-pills"><span class="detail-pill">APPLY FOLDER NAME</span><span class="detail-pill">APPLY FIELDS</span><span class="detail-pill">PROMOTE NEW</span></div>
-</div>
-<div class="detail-visual detail-crop"><img alt="Repair and save controls in MOD1" src="assets/screenshots/toolkit_mod1.jpg"/></div>
-</article>
-</div>
-</section>
-<section class="mod1-flow">
-<div class="container">
-<h2>The first step toward a reliable master collection</h2>
-<div class="flow-grid">
-<div class="flow-step"><div class="flow-icon">⇩</div><h3>Import</h3><p>CSV export or Discogs API</p></div>
-<div class="flow-step"><div class="flow-icon">⛓</div><h3>Match</h3><p>Align incoming records with master data</p></div>
-<div class="flow-step"><div class="flow-icon">⌕</div><h3>Analyze</h3><p>Find clean, changed and new items</p></div>
-<div class="flow-step"><div class="flow-icon">✓</div><h3>Review</h3><p>Inspect every important difference</p></div>
-<div class="flow-step"><div class="flow-icon">▰</div><h3>Update</h3><p>Apply approved repairs and save</p></div>
-<div class="flow-step"><div class="flow-icon">↻</div><h3>Ready</h3><p>Clean master data for the next module</p></div>
-</div>
-</div>
-</section>
-<section class="mod1-closing">
-<div class="container">
-<div class="cta-band">
-<div><h2>A clean master collection is the foundation for everything that follows.</h2><p>MOD1 keeps the source data accurate, controlled and ready for enrichment, inventory, marketplace and publishing workflows.</p></div>
-<nav class="module-ending-actions" aria-label="Module navigation"><a class="btn btn-primary" href="mod2.html">Next: MOD2 →</a><a class="btn btn-ghost" href="mod0.html">← Previous: MOD0</a></nav>
-</div>
-</div>
-</section>
-</main>
+<main class="field"><header><small>Music · Video · Comics &amp; Books</small><h1>MOD1 — Import &amp; Reconcile</h1><p>Compare Discogs data or a CLZ XML export with saved copies and decide what to add or update.</p></header><a class="go" href="modules.html">All modules →</a><a class="go" href="documentation.html#task1">Open manual →</a><figure><a href="assets/screenshots/v2-intake.webp" rel="noopener" target="_blank"><img alt="A demo Discogs CSV produces one NEW copy. Compare the three lanes before promotion." src="assets/screenshots/v2-intake.webp"/></a><figcaption>A demo Discogs CSV produces one NEW copy. Compare the three lanes before promotion. <small>Open full size ↗</small></figcaption></figure><figure><a href="assets/screenshots/v2-import.webp" rel="noopener" target="_blank"><img alt="MOD1 Music actions. SAVE MASTER writes locally. Update Discogs is a separate action." src="assets/screenshots/v2-import.webp"/></a><figcaption>MOD1 Music actions. SAVE MASTER writes locally. Update Discogs is a separate action. <small>Open full size ↗</small></figcaption></figure><figure><a href="assets/screenshots/v2-clz.webp" rel="noopener" target="_blank"><img alt="MOD1 Comics intake. Import XML, download missing artwork or open numbering in MOD3." src="assets/screenshots/v2-clz.webp"/></a><figcaption>MOD1 Comics intake. Import XML, download missing artwork or open numbering in MOD3. <small>Open full size ↗</small></figcaption></figure><figure><a href="assets/screenshots/v2-realreview.webp" rel="noopener" target="_blank"><img alt="CLZ preview with demo copies. Current is locked. Check Add or an eligible Review row to create a copy." src="assets/screenshots/v2-realreview.webp"/></a><figcaption>CLZ preview with demo copies. Current is locked. Check Add or an eligible Review row to create a copy. <small>Open full size ↗</small></figcaption></figure><article id="task1"><h2>Reconcile a Discogs collection</h2>
+<ol>
+<li>Open <strong>MOD1 → Music / Discogs</strong>. Check the MASTER count. Use <strong>Load Export</strong> for a Discogs collection CSV or <strong>Discogs API</strong> for the connected collection. Verify the source account, export count and folder before selecting records.</li>
+<li>Compare MASTER, EXPORT and DIFF. Use <strong>Compare Collection Copies…</strong> and <strong>Review Copy Links</strong> when two copies share a release. Compare instance ID, folder and notes. Leave uncertain links unresolved. A copy absent from the export may be local or outside the export scope.</li>
+<li>Check the full NEW group before <strong>Promote NEW</strong>. For existing rows, select the exact copies, use <strong>Update Master from Export</strong> and check each field direction. Keep locally verified grades, labels and prices unless the incoming values are intentional. Use <strong>Local Repairs</strong> for repairable fields.</li>
+<li>Use <strong>SAVE MASTER</strong>, check the backup and saved count, then <strong>Reload MASTER</strong> and find a changed copy. <strong>Update Discogs</strong> is a separate outward operation. Review its targets before making any remote changes.</li>
+</ol></article><article id="task2"><h2>Compare a CLZ export and save selected copies</h2>
+<ol>
+<li>In <strong>MOD1</strong>, choose <strong>Video / DVD &amp; Blu-ray</strong> for CLZ Movies or <strong>Comics &amp; Books</strong> for CLZ Comics. Check the workbook above the list. Open <strong>Import CLZ XML…</strong> and use <strong>Choose XML…</strong> if the suggested export is wrong. Check the filename, count and dates. Previewing the XML leaves the workbook unchanged.</li>
+<li>Read <strong>Action</strong>, <strong>Full barcode</strong> and <strong>Proposed fields / reason</strong>. Hover over the last column for details. <strong>Current</strong> means no change is proposed. <strong>Update</strong> targets an existing copy and starts checked. <strong>Add</strong> creates a copy. Video additions start checked. Comics additions start unchecked. <strong>Select All Additions</strong> checks every Add row.</li>
+<li><strong>Review</strong> means the importer cannot safely match or add that row automatically. Compare the actual copy, edition, barcode including any add-on, CLZ identity and existing master. Video Review rows cannot be applied. Resolve them at the source and preview again. For box sets check the physical set separately from its contents.</li>
+<li>For a genuinely separate comic with an uncertain match, check its <strong>Apply</strong> box. <strong>Select All Review Rows as New</strong> checks every eligible Review row, including possible duplicates. Clear doubtful rows. A row without usable new-copy data, such as a missing title, cannot be checked. Checked Review rows become new <strong>Unreviewed</strong> copies with their own BBaya Item IDs. They do not overwrite the possible match.</li>
+<li>Review all checked rows, including preselected updates. Choose whether to <strong>Download missing CLZ covers</strong>. Click <strong>Apply &amp; Save Master</strong> to write the checked changes immediately. If the XML or master changed, reopen the preview. Read the added and updated counts, workbook and backup location. Cover failures can occur after a successful save.</li>
+<li>Click <strong>OK</strong>, use <strong>Reload Master</strong> and find each new ID. Preview the same export again to check for unexpected additions. Skipped rows can reappear. Check Unreviewed copies for duplicates and fill in missing fields before pricing or publishing.</li>
+</ol></article><div class="routes"><a href="mod2.html"><small>Music</small><h3>MOD2 — Normalize &amp; Assign Sort ↗</h3>Review artist sort rules and preview Music shelf numbers before committing a batch.</a><a href="record-finder.html"><small>Music · Video · Comics &amp; Books</small><h3>Record Finder ↗</h3>Locate a physical copy, compare editions and export selected rows.</a></div></main>
 <footer><div class="container"><div class="footer-grid">
 <div><a class="brand" href="../index.html"><strong>BBaya</strong><span>.net</span></a><p class="muted">Tools and studios for collectors, independent sellers and media creators.</p></div>
 <div><h4>Collection</h4><a href="../library/index.html">Library</a><a href="../library/index.html">Formats</a><a href="../library/index.html">Record details</a></div>
-<div><h4>Discogs Toolkit</h4><a href="index.html">Overview</a><a href="modules.html">Modules</a><a href="workflow.html">Workflow</a><a href="automation.html">Automation</a></div>
+<div><h4>Discogs Toolkit</h4><a href="index.html">Overview</a><a href="modules.html">Modules &amp; Tools</a><a href="workflow.html">Workflow</a><a href="automation.html">Automation</a></div>
 <div><h4>BBaya</h4><a href="../iconlab/index.html">IconLab</a><a href="../about.html">About BBaya</a><a href="../news.html">News</a><a href="../contact.html">Contact</a></div>
 <div><h4>Support</h4><a href="documentation.html">Documentation</a><a href="../support.html">FAQ</a><a href="documentation.html#requirements">System requirements</a></div>
-</div><div class="copyright">© 2026 BBaya.net · Discogs Toolkit V1.0</div></div></footer>
+</div><div class="copyright">© 2026 BBaya.net · Discogs Toolkit v2</div></div></footer>
 <script src="assets/js/toolkit.js"></script>
 </body>
 </html>

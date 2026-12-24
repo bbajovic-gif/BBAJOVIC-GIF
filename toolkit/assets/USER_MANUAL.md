@@ -1,741 +1,104 @@
-# Discogs Toolkit v1 - User Manual
+# Discogs Toolkit v2 — User manual
 
-This manual explains the complete Discogs Toolkit from a user perspective.
+Choose a task below. Keep the same physical copy in view by checking its identifier after each save.
 
-It is written for daily use: what each module is for, what the main commands do, and what each action accomplishes. It avoids internal code details unless the file or folder name is useful for finding something.
+- **MOD0 — Control Center** · Music · Video · Comics & Books — Check workbook locations, accounts and backups before opening a collection.
+- **MOD1 — Import & Reconcile** · Music · Video · Comics & Books — Compare Discogs data or a CLZ XML export with saved copies and decide what to add or update.
+- **MOD2 — Normalize & Assign Sort** · Music — Review artist sort rules and preview Music shelf numbers before committing a batch.
+- **MOD3 — Master Enrichment** · Music · Video · Comics & Books — Fill metadata gaps, correct comic labels, replace covers and research Video and Comics prices.
+- **MOD4 — Inventory & Sales Cockpit** · Music — Move Music copies into inventory, manage listings and record completed sales.
+- **MOD5 — Market Research & Monetization** · Music · Video · Comics & Books — Compare market evidence, organize photos of the actual copy and prepare marketplace drafts.
+- **MOD6 — Catalog & Publishing** · Music · Video · Comics & Books — Build and review three separate catalogs in Publishing Studio. Copy, commit and push each reviewed build separately.
+- **Master Editor** · Music · Video — Correct conditions and asking prices, save reusable views and check bulk edits.
+- **Record Finder** · Music · Video · Comics & Books — Locate a physical copy, compare editions and export selected rows.
 
-## What The Suite Does
+## Check the master before you change anything
 
-Discogs Toolkit v1 helps manage a music collection and selling workflow from start to finish.
+1. Start **run_modules.py** from Discogs_Toolkit_v2. The icons in the upper right show which masters each card supports. Paired notes mean Music, a filmstrip means Video, and an open book with a speech bubble means Comics & Books. Hover for the full names. The icons describe the card as a whole. Individual actions can have narrower scope.
+2. Open **MOD0 → Paths & Locations**, check the listed workbooks and run **System Check**. Compare the configured master with the path shown when you open a module. This installation uses Music_Master.xlsx, Video_Master.xlsx and Comics_Books_Master.xlsx under the same 01_Masters folder. Another installation can use different paths. The separate Other Items profile is outside these three catalogs.
+3. Close Excel and save pending work in other modules. Make a backup before a batch edit. If you change paths, use **Save Central Paths**, reopen the module and check the filename and a familiar copy. A changed-file warning means you should reload and compare again.
 
-The suite is organized around this flow:
+## Reconcile a Discogs collection
 
-```text
-Import records
-  -> clean and normalize them
-  -> enrich missing information
-  -> manage inventory and sales
-  -> research market value and prepare listings
-  -> publish catalogs and storefront exports
-```
+1. Open **MOD1 → Music / Discogs**. Check the MASTER count. Use **Load Export** for a Discogs collection CSV or **Discogs API** for the connected collection. Verify the source account, export count and folder before selecting records.
+2. Compare MASTER, EXPORT and DIFF. Use **Compare Collection Copies…** and **Review Copy Links** when two copies share a release. Compare instance ID, folder and notes. Leave uncertain links unresolved. A copy absent from the export may be local or outside the export scope.
+3. Check the full NEW group before **Promote NEW**. For existing rows, select the exact copies, use **Update Master from Export** and check each field direction. Keep locally verified grades, labels and prices unless the incoming values are intentional. Use **Local Repairs** for repairable fields.
+4. Use **SAVE MASTER**, check the backup and saved count, then **Reload MASTER** and find a changed copy. **Update Discogs** is a separate outward operation. Review its targets before making any remote changes.
 
-The main working file is your master collection spreadsheet:
+## Compare a CLZ export and save selected copies
 
-```text
-pipeline/data/master.xlsx
-```
+1. In **MOD1**, choose **Video / DVD & Blu-ray** for CLZ Movies or **Comics & Books** for CLZ Comics. Check the workbook above the list. Open **Import CLZ XML…** and use **Choose XML…** if the suggested export is wrong. Check the filename, count and dates. Previewing the XML leaves the workbook unchanged.
+2. Read **Action**, **Full barcode** and **Proposed fields / reason**. Hover over the last column for details. **Current** means no change is proposed. **Update** targets an existing copy and starts checked. **Add** creates a copy. Video additions start checked. Comics additions start unchecked. **Select All Additions** checks every Add row.
+3. **Review** means the importer cannot safely match or add that row automatically. Compare the actual copy, edition, barcode including any add-on, CLZ identity and existing master. Video Review rows cannot be applied. Resolve them at the source and preview again. For box sets check the physical set separately from its contents.
+4. For a genuinely separate comic with an uncertain match, check its **Apply** box. **Select All Review Rows as New** checks every eligible Review row, including possible duplicates. Clear doubtful rows. A row without usable new-copy data, such as a missing title, cannot be checked. Checked Review rows become new **Unreviewed** copies with their own BBaya Item IDs. They do not overwrite the possible match.
+5. Review all checked rows, including preselected updates. Choose whether to **Download missing CLZ covers**. Click **Apply & Save Master** to write the checked changes immediately. If the XML or master changed, reopen the preview. Read the added and updated counts, workbook and backup location. Cover failures can occur after a successful save.
+6. Click **OK**, use **Reload Master** and find each new ID. Preview the same export again to check for unexpected additions. Skipped rows can reappear. Check Unreviewed copies for duplicates and fill in missing fields before pricing or publishing.
 
-Most modules either read from it, compare against it, improve it, or use it to create selling/catalog outputs.
+## Correct a comic and assign its shelf label
 
-## Main Launcher
+1. Open **MOD3 → Comics Master**, click **Load** if needed and select one editable copy. Check the Item ID, series, issue and variant. Sold or locked copies cannot be edited. The **BBaya Item ID** identifies the record. **Local Copy #** is the replaceable shelf label.
+2. Use **Edit Format…** and choose the physical format. Use **Edit Issue / Volume…** to correct the issue, volume or arc, including a suffix where relevant. Confirm each dialog and check the pending row. **Date Added…** can set selected dates or fill blank dates from CLZ. Check the scope before proceeding.
+3. Select the copies to fix and click **Local Copy #**. Choose **Assign or correct numbers for selected comics**. If this choice is missing, cancel and select rows first. The preview lists the whole master, with other copies disabled in this mode.
+4. Compare **Current** and **Proposed**. Resolve **Choose format…** in **Label Format**. Single Issue uses **COM-**, Trade Paperback (TPB) **TPB-**, Graphic Novel **GN-**, Manga **MNG-**, Magazine **MAG-** and Hardcover **HC-**. Changing the selector also changes the format. For a magazine labelled COM-0002, expect a free MAG- number such as MAG-001. The numeric suffix can change.
+5. Check the change count and unresolved formats. Selected correction preserves valid labels and replaces missing or mismatched ones. **Keep existing labels and append missing** fills gaps in coverage across the master. **Renumber by series and issue within each format** can replace existing shelf labels across the master. Cancel if the scope is wrong.
+6. Click **Apply** to stage the proposal. Check the pending count, then **Save Master** to write it. Reload with **Load**, find the same Item ID, and verify format, issue and label before printing stickers. MOD1’s **Assign Copy Numbers in MOD3…** opens the numbering workspace. Recheck your selection there.
 
-Start the suite with:
+## Normalize Music and number Video
 
-```bat
-py run_modules.py
-```
+1. For Music, open **MOD2 → Load**. Filter **Needs Review**, **New Artists** and **Conflicts**. Compare spelling and sort names before **Mark Selected Safe / Create Rule**. Check other releases affected by a rule and use **Save**.
+2. In the Music copy-number workspace choose **Refresh Preview**. Resolve duplicate numbers and format conflicts, inspect existing and proposed values, then **Commit Assignment**. Check the saved workbook and reload a sample. Avoid renumbering physical stock that already has valid labels.
+3. For Video use **MOD3 → Video Master → Local Copy #**. **Keep existing labels — assign missing only** preserves old labels. **Alphabetical — renumber by title within format** can replace them. Both include filtered-out physical copies and exclude box-set contents. Check the full proposal, apply it, then **Save Master** and reload by Video ID.
 
-The launcher is the front door for the whole toolkit. It shows:
+## Fill missing metadata and covers
 
-- `MOD0` Control Center
-- `MOD1` Import & Reconcile
-- `MOD2` Normalize & Assign Sort
-- `MOD3` Master Enrichment
-- `MOD4` Inventory & Sales Cockpit
-- `MOD5` Market Research & Monetization
-- `MOD6` Catalog & Publishing
+1. In **MOD3 → Music Master**, use **Load MASTER**, then **Missing** or **Manual Review**. Check only the fields you need and try **Run Selected** on one release before **Run Current**. Check artist, pressing, year and source. Use **Missing Covers** or **Selected Covers** for artwork. Verify the preview, **Save MASTER** and reload the release.
+2. In MOD1’s Video or Comics tab use **Download Missing CLZ Covers…**. In an XML preview, **Download Missing Covers Now…** can fetch artwork for matched records without applying additions. Inspect the result for missing URLs or failed downloads. Check both sides in MOD3. A missing back is not evidence that the front failed.
+3. In **Video Master**, use **Download** for the cover cache. **Missing Backs** narrows the list and **Show All Rows** restores it. Check blank fronts separately. Select the right Video ID, copy your image to the clipboard and use **Paste Front Cover** or **Paste Back Cover**. Verify the side and orientation, **Save Master**, then **Load** and check both previews.
+4. In **Comics Master**, try **Download CLZ Covers** for saved links. It checks selected copies, or all copies if none are selected. For one editable copy use **Add Front Cover…** or **Add Back Cover…** and choose a JPG, PNG or WebP file. Check the staged preview and **Save Master**. Reopen the same Item ID. These are reference images. Keep photographs showing wear or included extras with the sale copy.
+5. For sale photos open **MOD5**. Use **Change Profile** and choose **Open Music**, **Open DVD & Blu-ray** or **Open Comics & Books**. Use **Reload Master**. Open **Photos**, select the copy, use **Add Photos**, **Set Role** and **Move Up** or **Move Down**. Check the first image, defects and identifiers before **Approve Photo Set**. Reopen the set to verify order. For Video or Comics use **Create Draft From Selected** in Research. For Music use **Add Selected to Draft Queue**. Check its photos, condition, shipping and price before any marketplace submission.
 
-### Launcher Commands
+## Research a price and decide what to ask
 
-`MOD0 Control Center`
+1. In **MOD3 → Video Master** select the correct release, choose **eBay Pricing only** and **Enrich Selected**. For a known listing use **Paste eBay Listing Link…**. In **Comics Master**, select copies and choose **eBay Pricing: Selected**. Reserve **eBay Pricing: All** for an intentional full run.
+2. In the pricing window use **Research Selected**. Match edition, format, region, issue, grade and bundle size. Check shipping, count and median. Use **Toggle Price Inclusion** to exclude unsuitable comparisons. Active listing prices show what sellers ask. They do not establish a completed sale.
+3. Review **Description & Covers…** separately. Use **Use Selected Prices** to return reference results to MOD3. Check the suggested CAD amount and source, then **Save Master** and reload. The standalone pricing tool instead offers **Write Selected Prices to Master**. Check the target before confirming.
+4. Set a separate asking price after inspection. In **Master Editor** choose **Music Master** or **Video Master**, find the exact copy and edit **Asking Price (CAD)** for Music or **Asking Price CAD** for Video. Check the status, use **Save** and reopen the file. **Save View** stores the view. **Save As** creates another file. For Comics verify **Approved Price (CAD)** in the configured workbook. If editing it directly, close Toolkit editors, back up the workbook, change only that copy, save and close Excel before reloading.
 
-Opens the settings and system dashboard. Use it before work sessions to confirm paths, folders, profiles, templates, and local setup.
+## Find a copy and manage Music inventory
 
-`MOD1 Import & Reconcile`
+1. Open **Record Finder** and choose **Music**, **DVD & Blu-ray** or **Comics & Books**. Search by title or local number. Compare the exact copy, condition, location and status. Use **Copy selected rows** or **Export selected CSV…** and verify the exported identifiers and row count. Use **View selected copy** to confirm the details. **Edit / Add Actual Photos…** and **Add / Replace Reference Cover…** open separate editing actions. Recheck the image on the same ID after saving.
+2. In **MOD4**, find the Music copy and check its asking price and listing status. Use **Move to Inventory** where appropriate and **Save Master to Disk**. Reopen and verify availability. A reserved copy can remain reserved.
+3. Before **Sell & Remove Discogs Listing…**, match the physical copy and listing to the sale. Confirm amount and removal only for a completed sale. Check sales history, the saved status and the remote listing before retrying any failure. Rebuild the catalog after a sale.
 
-Starts the import/reconciliation cockpit.
+## Build a local catalog for each library
 
-`MOD2 Normalize & Assign Sort`
+1. Open **MOD6 → Publishing Studio**. Pick the library first. Check **SOURCE MASTER**, count, output folder and destination. For a website update include both Website and JSON. Use **Configuration Studio** to inspect **Video Storefront**, **Comics Storefront** or **Website & Git**. Keep the preview folder separate from the website checkout. Disable **Publish After Build** for local review.
+2. For **MUSIC LIBRARY**, select the publishing profile, use **Validate** and check **Physical Copies**. Inspect the template with **Quick Preview**. Choose **BUILD MUSIC CATALOG**, confirm the required outputs and include Website for a browser review. Check the build report and **Open Build Folder**.
+3. For **VIDEO LIBRARY**, check movie, TV and box-set counts. Choose **BUILD VIDEO CATALOG**, select outputs and public detail fields, then confirm. Inspect a complete box set and its contents, both covers and the personal collection setting. Remove private fields from exports.
+4. For **COMICS LIBRARY**, verify the source, covers folder and output. Use **BUILD COMICS CATALOG** for Website and JSON. Check a magazine, a priced issue and an inquiry-only item. Confirm each title and issue opens the intended card.
+5. **GENERATE WEBSITE** builds a local website preview for the selected library. Open the generated files and check their timestamp. Review the actual results on a phone and desktop. A design preview alone cannot confirm buyer availability.
 
-Starts the data cleanup cockpit.
+## Check what buyers see
 
-`MOD3 Master Enrichment`
+- **Music** needs an available, for-sale copy and a positive asking price for **Add to Cart**. Grouped releases may show **Choose a copy**. A valid active promotion replaces the asking price and must be lower and positive. Sold, reserved, unavailable and personal copies cannot be bought. An unpriced copy may show its status or PERSONAL COLLECTION without a cart button.
+- **Video** needs an available or for-sale status and a positive **Asking Price CAD**. A sold listing overrides availability. Expect **Sold**, **Personal collection** or **Price coming soon** for other cases. Personal copies may be hidden. For a promotion set **Promotion** to YES on an available priced copy. The asking price still applies. Box-set components are not independent sale cards. Check incomplete titles and images manually.
+- **Comics** uses **Approved Price (CAD)** for a positive CA$ price. Otherwise buyers see **Inquire for price**. Both use **Inquire about this item**. A missing front shows **Cover unavailable**. A missing title or absent BB-COM- identifier can omit a row. Duplicate or malformed included IDs can stop a build.
+- **Important for Comics** — the current builder does not filter sold, unavailable or Unreviewed copies by status. Even a sold copy can display its approved price. Review the published selection against the master. If a copy must be excluded, stop and prepare a separate, verified catalog workbook without it, point Comics Storefront to that file and rebuild. Keep the original inventory intact.
 
-Starts the enrichment cockpit.
+## Publish only a reviewed build
 
-`MOD4 Inventory & Sales Cockpit`
+1. In **MOD6**, confirm the selected library, repository, remote, branch and destination in **Website & Git**. Choose **UPDATE BBAYA.NET** to open review. Select each ADD or UPDATE file to see its differences. Stop if unrelated edits appear. Preserve existing work before accepting any replacement option.
+2. **1 · Copy Approved Files** writes to the local checkout. Check the reported backup and inspect the copied pages. Enter a descriptive Git commit message. **2 · Commit Reviewed Changes** creates a local commit. Verify its identifier and files.
+3. Only when authorized to publish, use **3 · Push Commit**. Check the success message and deployed library after deployment. Test a known item, an unavailable copy, images and navigation. Repeat for each library separately. If a step fails, inspect the local changes and commit history before retrying.
 
-Starts the inventory and sales management cockpit.
+## Prepare and check a marketplace draft
 
-`MOD5 Market Research & Monetization`
+1. In **MOD5 → Research**, check the profile and currency. For Music use **Load Master**, choose the release and use **Search**. For Video use **Research & Price Selected on eBay…** or **Research Kijiji / Facebook…**. For Comics use **Research Selected…**. Check that the listings refer to the same edition and quantity. Local comparisons do not set eBay reference fields.
+2. Verify the copy and approved photos before adding it to a draft. In **Draft Package Editor** check the title, description, asking price, currency and image order. Reopen the package in **Posting Center** to check its contents before submitting anything. Check **Listing History** and the destination account before repeating a posting.
+3. For Comics the profile also exposes **Refresh from CLZ…** and **Download CLZ Covers…**. If you already applied the XML in MOD1, reload the master and verify its IDs before considering more additions.
 
-Starts the pricing, marketplace research, and listing-preparation tool.
+## Make a controlled bulk edit
 
-`MOD6 Catalog & Publishing`
-
-Opens Publishing Studio to select a publishing profile, preview a project, and build catalog outputs.
-
-`DATA FOLDER`
-
-Opens the live data folder where master files, backups, covers, and related working files are stored.
-
-`TOOLKIT ROOT`
-
-Opens the main Discogs Toolkit folder.
-
-`ABOUT`
-
-Shows a short description of the suite and module list.
-
-## Recommended Daily Workflow
-
-For collection maintenance:
-
-```text
-MOD1 -> MOD2 -> MOD3 -> MOD4
-```
-
-For selling and publishing:
-
-```text
-MOD4 -> MOD5 -> MOD6
-```
-
-For setup or troubleshooting:
-
-```text
-MOD0
-```
-
-You do not need to run every module every time. Use the module that matches the job you are doing.
-
-# MOD0 - Control Center
-
-MOD0 is the control room for the whole suite.
-
-Use MOD0 to check whether the toolkit is ready before starting real work. It helps with paths, folders, accounts, browser profiles, templates, branding, backups, logs, and health checks.
-
-## Main Purpose
-
-MOD0 answers:
-
-- Is the master file available?
-- Are the Market_Posting folders available?
-- Are browser profile folders set up?
-- Are templates and branding assets present?
-- Where are my settings, logs, backups, and folders?
-- Is the toolkit ready for a work session?
-
-## Main Commands
-
-`System Check`
-
-Runs a health check. It verifies key paths, master file availability, posting folders, browser profiles, and related setup. Use this when something feels off or before a bigger work session.
-
-`Open Master`
-
-Opens `master.xlsx`. Use this only for inspection unless you are intentionally making manual spreadsheet edits.
-
-`Open Market_Posting`
-
-Opens the external posting workspace used for templates, packages, browser profiles, and marketplace outputs.
-
-`Create Backup`
-
-Creates a timestamped backup copy of the master file. Use this before major imports, repairs, sales updates, or experiments.
-
-`Paths & Locations`
-
-Opens the path editor. Use this to set or change the Market_Posting root folder and other important locations.
-
-`APIs & Accounts`
-
-Shows local account/config locations for Discogs and marketplace services. It does not display private token values. Use it to find where account settings live.
-
-`Browser Profiles`
-
-Shows browser profile folders for KP, Discogs, eBay, Facebook, Kupindo, and Kijiji. Use these folders when login/session reuse matters for automation or posting.
-
-`Templates & Blocks`
-
-Opens template folders used for marketplace listings, posting text, and catalog output.
-
-`Branding & Appearance`
-
-Opens logo, launcher artwork, and branding asset folders. Use this when changing visual identity or catalog artwork.
-
-`Diagnostics & Health`
-
-Runs diagnostics and shows the current health state.
-
-`Backups`
-
-Opens the backup folder.
-
-`Logs`
-
-Opens the MOD0 activity log.
-
-`Settings`
-
-Opens the user path settings file.
-
-`Clear Cache`
-
-Deletes temporary/cache files used by parts of the toolkit. Use this if old images, thumbnails, or temporary results appear stale.
-
-`Export Settings`
-
-Saves current user settings to a JSON file. Use this before moving the toolkit or keeping a setup backup.
-
-`Import Settings`
-
-Loads settings from a saved export file. Use this when restoring setup on the same machine or after reorganizing folders.
-
-`Reset Settings`
-
-Returns user path settings to the default Market_Posting location. Use only if your path setup is wrong and you want to restart from defaults.
-
-# MOD1 - Import & Reconcile
-
-MOD1 is where new Discogs data enters the system.
-
-Use MOD1 after exporting or syncing Discogs collection data. It compares Discogs against your master file and shows what is new, changed, missing, repairable, or needs review.
-
-## Main Purpose
-
-MOD1 answers:
-
-- What records are new?
-- What records changed?
-- What records are missing?
-- What can be safely repaired?
-- What needs human review?
-- What collection notes or conditions should be synced with Discogs?
-
-## What It Accomplishes
-
-MOD1 protects the master file from blind imports. Instead of dumping new data directly into the master, it lets you preview differences and decide what should happen.
-
-## Main Commands
-
-`Load Master`
-
-Loads the current master spreadsheet. This is your local authority.
-
-Use it when:
-
-- opening MOD1
-- after saving master changes
-- after replacing or restoring the master file
-
-`Load Export`
-
-Loads a Discogs CSV export.
-
-Use it when you downloaded a collection export from Discogs and want to compare it against the master.
-
-`Load Discogs API`
-
-Pulls collection data directly from Discogs using configured account settings.
-
-Use it when you want a fresh view of the Discogs collection without manually importing a CSV.
-
-`Preview`
-
-Calculates the differences between MASTER and EXPORT/API data.
-
-This is a dry run. It does not mean everything will be saved. It shows what changed and what needs attention.
-
-`NEW`
-
-Shows records that appear in Discogs but not in the master file.
-
-What it accomplishes:
-
-- helps identify newly added Discogs collection items
-- prevents duplicates by showing them before they are promoted
-
-`Promote NEW`
-
-Adds selected new records into the master file.
-
-Use it only after checking that the records are truly missing from the master.
-
-`REPAIRABLE`
-
-Shows records with safe fixes, such as folder name or local copy number differences.
-
-What it accomplishes:
-
-- separates simple housekeeping fixes from risky identity changes
-
-`Apply FolderName`
-
-Updates missing or incorrect folder names in the master from Discogs-side data.
-
-`Apply Selected Fields`
-
-Applies selected safe field repairs.
-
-Use this carefully. MOD1 is designed to keep identity fields under review.
-
-`REVIEW`
-
-Shows records that need human judgment.
-
-Examples:
-
-- different release ID
-- different title
-- different catalog number
-- duplicate-copy ambiguity
-- identity mismatch
-
-Do not blindly apply review items. Inspect them first.
-
-`SYNC`
-
-Shows records where local master metadata differs from Discogs collection metadata.
-
-Usually this involves:
-
-- media condition
-- sleeve condition
-- collection notes
-
-`Update Discogs`
-
-Pushes supported master metadata back to Discogs.
-
-What it accomplishes:
-
-- keeps Discogs conditions/notes aligned with your master
-- useful after local cleanup
-
-`INVENTORY`
-
-Shows records marked as inventory/selling stock rather than ordinary collection records.
-
-`Save Master`
-
-Saves approved changes back into the master spreadsheet. Use this after promoting new records or applying repairs.
-
-`Search / Filter`
-
-Narrows the visible rows. Use this to find an artist, release, folder, format, or issue type.
-
-`Copy Row / Copy Diff`
-
-Copies row or difference details. Useful when troubleshooting or comparing before making a decision.
-
-# MOD2 - Normalize & Assign Sort
-
-MOD2 is the data cleanup cockpit.
-
-Use MOD2 after imports and before enrichment, pricing, sales management, or publishing.
-
-## Main Purpose
-
-MOD2 answers:
-
-- Are artist names clean?
-- Are Artist Sorted values correct?
-- Are local copy numbers assigned?
-- Are there duplicate or conflicting copy numbers?
-- Are important fields missing?
-- Is the master file ready for the next modules?
-
-## What It Accomplishes
-
-MOD2 turns imported collection data into organized, consistent inventory data.
-
-## Main Areas
-
-### Artist Normalization
-
-Use this area to clean and standardize artist names.
-
-Common accomplishments:
-
-- convert personal names into sortable form
-- handle bands and articles like `The`
-- identify new artists
-- maintain normalization rules
-- reduce repeated manual cleanup
-
-Commands may include:
-
-`Load Master`
-
-Loads the current master file into the normalization view.
-
-`Apply Rules`
-
-Applies saved artist normalization rules to matching records.
-
-`Create Rule`
-
-Creates a new rule for an artist or name pattern.
-
-`Save Master`
-
-Saves cleaned artist/sort values back to the master file.
-
-`Filter Needs Review`
-
-Shows records that need manual attention.
-
-`Filter New Artists`
-
-Shows artists that are not yet covered by existing rules.
-
-### Local Copy Number Assignment
-
-Use this area to assign or repair local copy numbers.
-
-Common accomplishments:
-
-- assign copy numbers by format
-- detect missing numbers
-- detect duplicate number conflicts
-- preserve existing locked numbers
-- assign only empty numbers when needed
-
-Commands may include:
-
-`Assign Numbers`
-
-Generates local copy numbers based on the selected mode and filters.
-
-`Lock Existing Numbers`
-
-Prevents already assigned numbers from being overwritten.
-
-`Assign Only Empty`
-
-Only fills blank local copy number fields.
-
-`Filter Changed Only`
-
-Shows rows where the proposed number differs from the current one.
-
-`Filter Conflicts`
-
-Shows duplicate or invalid copy number situations.
-
-`Save Master`
-
-Writes accepted numbering changes back to the master file.
-
-### Utilities
-
-Use this area to audit and clean master data.
-
-Common accomplishments:
-
-- find missing artist/title/release fields
-- find duplicates
-- check folder consistency
-- review format distribution
-- export audit results
-
-Commands may include:
-
-`Integrity Check`
-
-Checks for missing or suspicious core fields.
-
-`Duplicate Finder`
-
-Finds duplicate release IDs, duplicate local copy numbers, or duplicate folder assignments.
-
-`Format Map`
-
-Shows how formats are distributed and mapped.
-
-`Artist Audit`
-
-Checks artist rule coverage and sorting consistency.
-
-`Folder Audit`
-
-Checks folder names and folder-related consistency.
-
-`Copy Results`
-
-Copies the current audit results.
-
-`Export Results`
-
-Exports current or all utility output.
-
-# MOD3 - Master Enrichment
-
-MOD3 improves records after they are structurally clean.
-
-Use MOD3 when the master file is imported and normalized but still needs better metadata.
-
-## Main Purpose
-
-MOD3 answers:
-
-- Which records are missing enrichment data?
-- Can artist origin be improved?
-- Can release year be checked?
-- Can cover images be downloaded?
-- Which records are ready for inventory, sale, or catalog use?
-
-## What It Accomplishes
-
-MOD3 adds useful supporting information so records are more complete and useful downstream.
-
-## Main Commands
-
-`Load Master`
-
-Loads records from the master file.
-
-`Scan Missing Data`
-
-Finds records with missing or incomplete enrichment fields.
-
-`Enrich Selected`
-
-Runs enrichment for selected records.
-
-`Enrich All / Batch Enrich`
-
-Runs enrichment over a larger set of records.
-
-Use batch enrichment when you have time and the data source/account setup is ready.
-
-`Download Covers`
-
-Downloads cover images for records when Discogs release IDs or links are available.
-
-What it accomplishes:
-
-- prepares records for catalogs
-- improves marketplace listing visuals
-- supports MOD6 publishing
-
-`Lookup Artist Origin`
-
-Attempts to fill or improve artist origin/country values.
-
-`Lookup Release Year`
-
-Attempts to confirm or fill release year values.
-
-`Save Results`
-
-Writes accepted enrichment values back to the master or related cache files.
-
-`Review Errors`
-
-Shows records that could not be enriched or need manual correction.
-
-# MOD4 - Inventory & Sales Cockpit
-
-MOD4 is the operational inventory and sales module.
-
-Use MOD4 after records are imported, cleaned, and enriched. This is where records become manageable selling inventory.
-
-## Main Purpose
-
-MOD4 answers:
-
-- What is active inventory?
-- What is priced?
-- What has sold?
-- What needs sync with Discogs?
-- What moved between statuses?
-- What should be exported or reviewed for sales?
-
-## What It Accomplishes
-
-MOD4 turns collection data into working business inventory.
-
-## Main Commands
-
-`Load Master`
-
-Loads the current master inventory data.
-
-`Refresh View`
-
-Reloads or redraws the current inventory view.
-
-`Search`
-
-Finds records by artist, title, release ID, local copy number, status, or other visible fields.
-
-`Sort`
-
-Sorts records by the selected column or rule.
-
-`View Preset`
-
-Switches between different inventory views, such as active inventory, sold items, missing prices, or status groups.
-
-`Update Discogs / Sync Discogs`
-
-Synchronizes selected information with Discogs.
-
-What it accomplishes:
-
-- aligns local inventory data with Discogs-side information
-- helps prevent stale sale/listing metadata
-
-`Detect New Records`
-
-Finds records that are present in one source but not another.
-
-`Reconcile`
-
-Compares local and Discogs-side data and identifies differences.
-
-`Save`
-
-Writes accepted inventory changes.
-
-`Mark Sold`
-
-Moves selected inventory into sold status and records sale details.
-
-The sold ledger is stored at `pipeline/data/outputs/sold_v1_64.xlsx`. MOD4 resolves this path from the toolkit location, independent of the working directory.
-
-`Move / Change Status`
-
-Changes a record between collection, inventory, sold, archived, or other supported statuses.
-
-`Export`
-
-Creates an output file for inventory, sold records, or selected views.
-
-`Validate Inventory`
-
-Checks for missing required inventory fields, invalid statuses, missing prices, or inconsistent sale data.
-
-Marketplace research tools have been removed from the MOD4 UI. Use MOD5 for pricing comparisons and listing preparation.
-
-# MOD5 - Market Research & Posting
-
-MOD5 prepares inventory for marketplace research, photos, drafts, and assisted posting. Select a Music, Video, or Other profile and confirm its master workbook before working on items.
-
-## Current pages
-
-- **Research**: compare marketplace listings and pricing for the active profile.
-- **Photos**: prepare actual item photos with the profile photo station.
-- **Draft Package Editor**: assemble listing text, images, and package details.
-- **Posting Center**: inspect prepared packages and use available posting assistance. Final publish remains manual.
-- **Marketplace Explorer**: inspect marketplace references when available.
-- **Templates**: edit reusable listing content and preview templates.
-- **Settings**: inspect module settings.
-
-The **DISPLAY** selector starts at CAD and also offers USD, EUR, and RSD. The profile banner provides **Reload Master**, **Open Master**, and **Change Profile** controls.
-
-Run the installed module from the toolkit root:
-
-```bat
-python -m pipeline.mod5_market_research.main
-```
-
-Older guides describing separate KP Music/KP Other/Discogs tabs, Analytics, Excel pages, or a `mod5_market_research_test` launcher are historical. See [the current MOD5 guide](pipeline/mod5_market_research/README.md) and [the cleanup catalogue](docs/cleanup/README.md).
-
-# MOD6 - Catalog & Publishing
-
-Canada and Serbia share the same master. Leave **Region** blank for Canada; enter **Serbia** to include a record only in the Serbia catalog. Select the corresponding publishing profile in MOD6. See [catalog region instructions](docs/CATALOG_REGIONS.md).
-
-MOD6 is the catalog and publishing control center.
-
-Start it from the MOD6 launcher card, or run from the toolkit root:
-
-```bat
-py -m pipeline.mod6_catalog_control_center.mod6_publishing_center
-```
-
-## Publishing Studio workflow
-
-1. Select a publishing profile. Use **Validate** to check its setup and **Manage Profiles** to edit destinations and routes.
-2. Confirm the selected master workbook and covers folder. Use the source controls to change, open, or reload the master.
-3. Choose the project, template, language, currency, and desired outputs. Available output types include Website, Excel, JSON, Markdown, PDF, and Package.
-4. Use the template gallery and **Quick Preview** to inspect the design before building.
-5. Use **Configuration Studio** for project settings, branding, logos, templates, languages, and data paths. Save the project before building.
-6. Click **BUILD CATALOG**. Review generated outputs and the build log/manifest before using the publishing actions.
-
-Publishing profiles own destination and routing settings. Configuration Studio owns project content and design. The redesign note calls the latter Project Design Studio; the current code still labels it Configuration Studio.
-
-The Excel control workbook at `pipeline/mod6_catalog_control_center/BBaya_Catalog_Control_Center.xlsx` remains part of backend and older batch build workflows. It is not the window opened by the launcher.
-
-See [the MOD6 guide](pipeline/mod6_catalog_control_center/README.md) for the current workflow. Older workbook manuals are listed separately in [the documentation index](docs/README.md).
-
-# Safe Working Practices
-
-## Before Big Changes
-
-Use MOD0 `Create Backup`.
-
-## Before Importing New Discogs Data
-
-Use MOD1 and preview differences before saving.
-
-## Before Publishing Catalogs
-
-Use MOD2, MOD3, and MOD4 first so records are clean, enriched, and priced.
-
-## Avoid Manual Spreadsheet Edits When Possible
-
-Use the module buttons/workflows when available. Manual spreadsheet edits are sometimes useful, but module workflows usually create safer, more consistent results.
-
-## Keep Credentials Private
-
-Do not share settings files or screenshots that show Discogs tokens, marketplace credentials, or private paths.
-
-# Quick Decision Guide
-
-Use `MOD0` when setup, folders, paths, templates, or accounts need attention.
-
-Use `MOD1` when new Discogs data needs to be imported or compared.
-
-Use `MOD2` when names, sorting, copy numbers, or data quality need cleanup.
-
-Use `MOD3` when metadata, origins, years, or covers are missing.
-
-Use `MOD4` when managing inventory, sales, pricing, statuses, or Discogs sync.
-
-Use `MOD5` when researching market prices or preparing listings.
-
-Use `MOD6` when generating catalogs, storefront exports, or publishing outputs.
-
-
-<!-- CURRENT VIDEO WORKFLOW -->
-
-## Music, Video and Git workflows — 11 October 2026
-
-### Website profiles and Git deployment
-
-Open Websites & Publishing, select a profile, and use Git & Deployment to set the local repository, remote name, reference URL, expected branch and relative Music/Video destination folders. Show Git Status checks the working tree; Test Git Connection reads the remote. Save Profiles before opening MOD6. The remote URL is a reference, not a command to reconfigure Git. Authentication uses Git credentials; no passwords are stored in the profile.
-
-![MOD0: shared website profile Git settings and connection check](screenshots/toolkit_mod0-Git.jpg)
-
-### Enrich and review Video Master
-
-Switch to Video Master. Select one or several records and choose All sources, TMDB only, Release + Back only, or eBay pricing only. Review metadata matches and physical DVD/Blu-ray editions before accepting. In eBay Pricing, search the selected records, review comparables and use selected prices. These are active asking-price references, not completed-sale values. Set your own Asking Price CAD and Inventory Status separately. Updates stay in the session cache until Save Master; an exit warning protects unsaved changes. Filters, columns, selection and table position are retained during refreshes. Complete box sets are single items; components appear only as contents. Close the workbook in Excel before saving from MOD3.
-
-![MOD3: Video enrichment table, eBay references and release preview](screenshots/toolkit_mod3-video.jpg)
-
-![MOD3: select the matching DVD release in the external browser before downloading its back cover](screenshots/toolkit_mod3-video2.jpg)
-
-### Build Music and Video libraries, then publish
-
-Choose Music Library or Video Library first. Music uses the music Master and templates; Video uses Video Master and its dedicated storefront design. Default build folders are C:\BBaya_Output\Music and C:\BBaya_Output\Video; change them in Configuration Studio. Select Website, Excel, JSON, Markdown, PDF or Package outputs. Video field selection uses actual Video Master columns. For website publishing, build Website and JSON, check the preview, then use Publish to Website. Review differences, approve backing up existing local edits when prompted, and Copy Approved Files. Check the local website before Commit Reviewed Changes. Push Commit is a separate action; successful push does not guarantee hosting deployment has finished. MOD6 reads Git settings from the selected MOD0 website profile. Copy retains the original build and backs up overwritten files; homepage and shared offer wording are preserved. Music Videos uses Music in Genres or TMDB Genres, or music Content Type; Storefront Section overrides routing. Musical alone remains Films & Television. Box-set components are excluded.
-
-![MOD6: Music Library selected, output choices and publishing actions](screenshots/toolkit_mod6-3.jpg)
-
-![MOD6: Video Library selected with its dedicated catalog preview](screenshots/toolkit_mod6-4.jpg)
-
-![MOD6: Video output formats and actual Master field selection](screenshots/toolkit_mod6-Git.jpg)
-
-<!-- END CURRENT VIDEO WORKFLOW -->
+1. In **Master Editor** choose **Music Master** or **Video Master**. Use **Search Columns** and **Format Filter** to bring the relevant fields into view. **Save View** keeps this layout for later.
+2. Select only the intended editable copies. Use **Bulk Edit** for a shared value. Check the field and affected rows, including different editions of the same title. Inspect **Change History** and use **Undo Last** if necessary before **Save**.
+3. Reopen the saved file and verify a changed row and an untouched neighbor. For Music, **Add Record…** can create a local entry. Check for an existing copy first. Use **Link Discogs…** only after verifying the release and copy identity.
