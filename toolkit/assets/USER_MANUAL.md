@@ -5,11 +5,11 @@ Choose a task below. Keep the same physical copy in view by checking its identif
 - **MOD0 — Control Center** · Music · Video · Comics & Books — Check workbook locations, accounts and backups before opening a collection.
 - **MOD1 — Import & Reconcile** · Music · Video · Comics & Books — Compare Discogs data or a CLZ XML export with saved copies and decide what to add or update.
 - **MOD2 — Normalize & Assign Sort** · Music — Review artist sort rules and preview Music shelf numbers before committing a batch.
-- **MOD3 — Master Enrichment** · Music · Video · Comics & Books — Fill metadata gaps, correct comic labels, replace covers and research Video and Comics prices.
+- **MOD3 — Master Enrichment** · Music · Video · Comics & Books — Research Music prices with Discogs or eBay, compare Video and Comics listings, correct labels and replace covers.
 - **MOD4 — Inventory & Sales Cockpit** · Music — Move Music copies into inventory, manage listings and record completed sales.
 - **MOD5 — Market Research & Monetization** · Music · Video · Comics & Books — Compare market evidence, organize photos of the actual copy and prepare marketplace drafts.
 - **MOD6 — Catalog & Publishing** · Music · Video · Comics & Books — Build and review three separate catalogs in Publishing Studio. Copy, commit and push each reviewed build separately.
-- **Master Editor** · Music · Video — Correct conditions and asking prices, save reusable views and check bulk edits.
+- **Master Editor** · Music · Video — Edit individual fields, round asking prices, apply percentage discounts and manage promotions.
 - **Record Finder** · Music · Video · Comics & Books — Locate a physical copy, compare editions and export selected rows.
 
 ## Check the master before you change anything
@@ -89,6 +89,7 @@ Choose a task below. Keep the same physical copy in view by checking its identif
 2. For example, if LP-001 is your keeper and LP-002 is for sale, check the sleeve label, location, condition and status against LP-002. Use **View selected copy**. Keep its Copy ID handy when you switch to Master Editor. Search again there and verify the ID before changing a field.
 3. For **DVD & Blu-ray**, search by title or barcode and narrow by format. For **Comics & Books**, compare publisher, issue and format to distinguish a single issue from a collected edition. Make comic changes in **MOD3 → Comics Master**.
 4. Use Ctrl or Shift to select several copies for a shelf check. **Copy selected rows** or **Export selected CSV…** leaves the master unchanged. Open the export and compare IDs and row count. After editing elsewhere, reopen Record Finder and verify the same copy.
+5. For images, choose **Edit / Add Actual Photos…** for the physical copy or **Add / Replace Reference Cover…** for reference artwork. Check the copy ID and preview before saving, then reopen to verify the image.
 
 ### Check inventory and listings
 

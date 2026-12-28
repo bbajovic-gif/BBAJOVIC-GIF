@@ -10,6 +10,7 @@ Browsing and exporting leave the workbook unchanged. **Edit / Add Actual Photos�
 2. For example, if LP-001 is your keeper and LP-002 is for sale, check the sleeve label, location, condition and status against LP-002. Use **View selected copy**. Keep its Copy ID handy when you switch to Master Editor. Search again there and verify the ID before changing a field.
 3. For **DVD & Blu-ray**, search by title or barcode and narrow by format. For **Comics & Books**, compare publisher, issue and format to distinguish a single issue from a collected edition. Make comic changes in **MOD3 → Comics Master**.
 4. Use Ctrl or Shift to select several copies for a shelf check. **Copy selected rows** or **Export selected CSV…** leaves the master unchanged. Open the export and compare IDs and row count. After editing elsewhere, reopen Record Finder and verify the same copy.
+5. For images, choose **Edit / Add Actual Photos…** for the physical copy or **Add / Replace Reference Cover…** for reference artwork. Check the copy ID and preview before saving, then reopen to verify the image.
 
 ## Why a separate Finder exists
 
