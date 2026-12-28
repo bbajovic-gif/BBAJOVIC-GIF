@@ -59,6 +59,23 @@ Choose a task below. Keep the same physical copy in view by checking its identif
 
 ## Research a price and decide what to ask
 
+### Music with a Discogs Release ID
+
+1. Open **MOD3 → Music Master → Load MASTER**. Match the catalog number, pressing and format to the record. Select the copy, choose **PRICING ONLY** and click **Run Selected**.
+2. Compare **Lowest (CAD)**, **Median (CAD)** and **Highest (CAD)** with **Discogs Suggested (CAD)**. The suggestion uses the median when available. A fallback based on Near Mint or Mint can repeat across the range. Inspect the vinyl and sleeve before using that figure. Existing prices may be retained.
+3. Check the selected row, click **Save MASTER** and reload. Use Master Editor to decide what to ask.
+
+### Music without a Discogs Release ID
+
+1. In **Music Master**, open **Needs Pricing…** with **No Discogs Release ID** checked. Look for a Collection or Inventory copy with a permanent Copy ID and a missing or previously researched suggestion.
+2. Select the record, check the keywords and click **Research Selected on eBay**. Review the eBay Canada matches. Clear **Use** for CDs when pricing an LP, box sets, different pressings or badly mismatched grades. Compare shipping separately.
+3. Active prices are asking prices. For completed sales use **Open Sold Search** and **Add Sold Comparable…**. Checked sold comparisons take priority over active listings.
+4. Review the checked item prices before clicking a price button. The Toolkit calculates **Fast sell**, **Medium** and **High** at the 25th, 50th and 75th percentiles. With one match all three coincide. These are estimates, with no guarantee of a sale.
+5. **Clicking a tier writes the current copy immediately.** For a batch, review each row before confirming **Save Selected Suggestions**. The default is Medium unless you supply a manual price with **Enter Manual Price…**.
+6. Reload the saved master. Verify **Discogs Suggested (CAD)** and check **Enrichment Notes** for the eBay source. The same column holds either source. **Asking Price (CAD)** stays separate.
+
+### Video and Comics & Books
+
 1. In **MOD3 → Video Master** select the correct release, choose **eBay Pricing only** and **Enrich Selected**. For a known listing use **Paste eBay Listing Link…**. In **Comics Master**, select copies and choose **eBay Pricing: Selected**. Reserve **eBay Pricing: All** for an intentional full run.
 2. In the pricing window use **Research Selected**. Match edition, format, region, issue, grade and bundle size. Check shipping, count and median. Use **Toggle Price Inclusion** to exclude unsuitable comparisons. Active listing prices show what sellers ask. They do not establish a completed sale.
 3. Review **Description & Covers…** separately. Use **Use Selected Prices** to return reference results to MOD3. Check the suggested CAD amount and source, then **Save Master** and reload. The standalone pricing tool instead offers **Write Selected Prices to Master**. Check the target before confirming.
@@ -66,9 +83,17 @@ Choose a task below. Keep the same physical copy in view by checking its identif
 
 ## Find a copy and manage Music inventory
 
-1. Open **Record Finder** and choose **Music**, **DVD & Blu-ray** or **Comics & Books**. Search by title or local number. Compare the exact copy, condition, location and status. Use **Copy selected rows** or **Export selected CSV…** and verify the exported identifiers and row count. Use **View selected copy** to confirm the details. **Edit / Add Actual Photos…** and **Add / Replace Reference Cover…** open separate editing actions. Recheck the image on the same ID after saving.
-2. In **MOD4**, find the Music copy and check its asking price and listing status. Use **Move to Inventory** where appropriate and **Save Master to Disk**. Reopen and verify availability. A reserved copy can remain reserved.
-3. Before **Sell & Remove Discogs Listing…**, match the physical copy and listing to the sale. Confirm amount and removal only for a completed sale. Check sales history, the saved status and the remote listing before retrying any failure. Rebuild the catalog after a sale.
+### Which copy is the buyer asking about?
+
+1. Open **Record Finder → Music**. Search for an artist, album, label or local number. Follow **Artist → Titles → Label / Studio → Physical copies**. Two LPs can share a release and cover but have different grades and prices.
+2. For example, if LP-001 is your keeper and LP-002 is for sale, check the sleeve label, location, condition and status against LP-002. Use **View selected copy**. Keep its Copy ID handy when you switch to Master Editor. Search again there and verify the ID before changing a field.
+3. For **DVD & Blu-ray**, search by title or barcode and narrow by format. For **Comics & Books**, compare publisher, issue and format to distinguish a single issue from a collected edition. Make comic changes in **MOD3 → Comics Master**.
+4. Use Ctrl or Shift to select several copies for a shelf check. **Copy selected rows** or **Export selected CSV…** leaves the master unchanged. Open the export and compare IDs and row count. After editing elsewhere, reopen Record Finder and verify the same copy.
+
+### Check inventory and listings
+
+1. In **MOD4**, find the Music copy and check its asking price and listing status. Use **Move to Inventory** where appropriate and **Save Master to Disk**. Reopen and verify availability. A reserved copy can remain reserved.
+2. Before **Sell & Remove Discogs Listing…**, match the physical copy and listing to the sale. Confirm amount and removal only for a completed sale. Check sales history, the saved status and the remote listing before retrying any failure. Rebuild the catalog after a sale.
 
 ## Build a local catalog for each library
 
@@ -98,6 +123,19 @@ Choose a task below. Keep the same physical copy in view by checking its identif
 3. For Comics the profile also exposes **Refresh from CLZ…** and **Download CLZ Covers…**. If you already applied the XML in MOD1, reload the master and verify its IDs before considering more additions.
 
 ## Make a controlled bulk edit
+
+### Change one field or run a sale
+
+1. Open **Master Editor → Music Master** or **Video Master**. Match the copy IDs from Record Finder. Use **Search Columns** to show condition, location and prices. Narrow the rows with **Format Filter**. Sold rows are locked.
+2. Correct an editable cell for one copy. If several LPs moved to the same shelf, select just those rows and use **Bulk Edit** to change their location together. Check the field and selection before applying a shared value.
+3. To set regular prices, check **Discogs Suggested (CAD)** for Music (including saved eBay research) or **eBay Suggested CAD** for Video. Select the copies and choose **Asking Price**. Pick 0%, 10% or 20% off. Each row uses its own suggestion. Missing or nonnumeric suggestions are skipped.
+4. Check whole-dollar rounding. Even 0% turns CA$26.50 into CA$27. At 20% off, CA$30 becomes CA$24. For a specific amount such as CA$23.95, edit the asking field directly.
+5. For a temporary sale, select the copies and choose **Promotion Price** if the workbook has that field. Choose 0%, 10% or 20%, check the count and click **Apply**. This uses the current asking price and rounds to cents. At 10% off CA$24, the promotion is CA$21.60 and the regular price stays CA$24.
+6. For a Music catalog sale, check availability, **For Sale** = Yes and **On Promotion** = Yes. The promotional amount must be positive and below the regular price. A 0% promotion gives no reduction. Calculating the amount alone leaves the flag unchanged.
+7. Review **Change History** and use **Undo Last** if necessary. Click **Save** and reopen the workbook. Compare both amounts and the flag on one changed copy and an untouched neighbor. **Save View** only saves the layout.
+8. Rebuild in **MOD6** and preview the buyer price before publishing. To end the offer set **On Promotion** to No, save, rebuild and publish again. Check external listings separately.
+
+### Other editing controls
 
 1. In **Master Editor** choose **Music Master** or **Video Master**. Use **Search Columns** and **Format Filter** to bring the relevant fields into view. **Save View** keeps this layout for later.
 2. Select only the intended editable copies. Use **Bulk Edit** for a shared value. Check the field and affected rows, including different editions of the same title. Inspect **Change History** and use **Undo Last** if necessary before **Save**.

@@ -2,6 +2,17 @@
 
 Master Editor is the Toolkit's direct editing workspace for Music and Video master data. Open the **Master Editor** card under **MASTER TOOLS** in the launcher. Screenshots use fictional records.
 
+## Change one field or run a sale
+
+1. Open **Master Editor → Music Master** or **Video Master**. Match the copy IDs from Record Finder. Use **Search Columns** to show condition, location and prices. Narrow the rows with **Format Filter**. Sold rows are locked.
+2. Correct an editable cell for one copy. If several LPs moved to the same shelf, select just those rows and use **Bulk Edit** to change their location together. Check the field and selection before applying a shared value.
+3. To set regular prices, check **Discogs Suggested (CAD)** for Music (including saved eBay research) or **eBay Suggested CAD** for Video. Select the copies and choose **Asking Price**. Pick 0%, 10% or 20% off. Each row uses its own suggestion. Missing or nonnumeric suggestions are skipped.
+4. Check whole-dollar rounding. Even 0% turns CA$26.50 into CA$27. At 20% off, CA$30 becomes CA$24. For a specific amount such as CA$23.95, edit the asking field directly.
+5. For a temporary sale, select the copies and choose **Promotion Price** if the workbook has that field. Choose 0%, 10% or 20%, check the count and click **Apply**. This uses the current asking price and rounds to cents. At 10% off CA$24, the promotion is CA$21.60 and the regular price stays CA$24.
+6. For a Music catalog sale, check availability, **For Sale** = Yes and **On Promotion** = Yes. The promotional amount must be positive and below the regular price. A 0% promotion gives no reduction. Calculating the amount alone leaves the flag unchanged.
+7. Review **Change History** and use **Undo Last** if necessary. Click **Save** and reopen the workbook. Compare both amounts and the flag on one changed copy and an untouched neighbor. **Save View** only saves the layout.
+8. Rebuild in **MOD6** and preview the buyer price before publishing. To end the offer set **On Promotion** to No, save, rebuild and publish again. Check external listings separately.
+
 ## Why Master Editor exists
 
 Importing and enrichment can supply release details, suggested prices and reference links. They cannot decide which shelf holds your copy, what condition that physical copy is in, which details you have personally verified, or what price you want to ask. Those decisions need your judgment.
