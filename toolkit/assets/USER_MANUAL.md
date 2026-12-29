@@ -75,6 +75,14 @@ Choose a task below. Keep the same physical copy in view by checking its identif
 6. Reopen Music Master. Check the gold **eBay Suggested (CAD)** beside the cyan **Discogs Suggested (CAD)**. Your selected tier or manual amount becomes the eBay suggestion. The workbook also keeps **eBay Fast Sell (CAD)**, **eBay Medium (CAD)**, **eBay High (CAD)**, **eBay Comparisons**, **eBay Research Date** and **eBay Basis**. Hover over the eBay suggestion to see the evidence count and date. A manual estimate without matches has no price range.
 7. **eBay vs Discogs** compares the two suggestions relative to Discogs. CA$30 versus CA$24 shows +25% in green. A drop of 25% or more appears in red. Smaller changes appear in gold. A dash means a price is missing. The comparison is calculated on screen. Neither source changes your asking or promotion price.
 
+### Check listings with a wide price range
+
+1. In **Music Master → eBay Pricing…**, choose **Wide price range (3×+)**. The highest checked price must be at least three times the lowest within the source used for the estimate. This flags a copy for review and leaves automatic Medium pricing enabled.
+2. Select a copy and click **Open ↗** beside any comparable. Check the edition, condition, format, quantity and shipping on eBay. A very low price could be for a sleeve alone. An active listing only tells you what the seller asks.
+3. Clear **Use** for unsuitable listings. Watch Medium recalculate. For example, CA$1, $24, $30, $36 and $50 have a median of $30. Removing the $1 listing raises the median to $33. Check the $50 listing too before deciding.
+4. Click **Medium** to replace the saved eBay suggestion for that copy. The asking price stays unchanged. To review before any automatic save, turn off **Auto-save Medium for missing eBay prices** before searching.
+5. Reopen **Saved comparisons** to see the latest results, date, links and checkmarks. Keep the .ebay-research.sqlite3 file alongside the workbook. A new successful search with results replaces the active comparisons. Older research without stored links needs a new search. Listings may expire.
+
 ### Video and Comics & Books
 
 1. In **MOD3 → Video Master** select the correct release, choose **eBay Pricing only** and **Enrich Selected**. For a known listing use **Paste eBay Listing Link…**. In **Comics Master**, select copies and choose **eBay Pricing: Selected**. Reserve **eBay Pricing: All** for an intentional full run.
