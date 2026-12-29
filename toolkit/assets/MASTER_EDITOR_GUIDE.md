@@ -6,7 +6,7 @@ Master Editor is the Toolkit's direct editing workspace for Music and Video mast
 
 1. Open **Master Editor → Music Master** or **Video Master**. Match the copy IDs from Record Finder. Use **Search Columns** to show condition, location and prices. Narrow the rows with **Format Filter**. Sold rows are locked.
 2. Correct an editable cell for one copy. If several LPs moved to the same shelf, select just those rows and use **Bulk Edit** to change their location together. Check the field and selection before applying a shared value.
-3. To set regular prices, check **Discogs Suggested (CAD)** for Music (including saved eBay research) or **eBay Suggested CAD** for Video. Select the copies and choose **Asking Price**. Pick 0%, 10% or 20% off. Each row uses its own suggestion. Missing or nonnumeric suggestions are skipped.
+3. Open the **Pricing** view and check both suggestions for the selected copies. Click **Asking Price**. For Music choose **Discogs**, **eBay**, **Average of both**, **Higher of both** or **Lower of both**. Combined choices skip copies missing either price. Video uses **eBay Suggested CAD**. Choose 0%, 10% or 20% off the selected reference. Review any skipped rows.
 4. Check whole-dollar rounding. Even 0% turns CA$26.50 into CA$27. At 20% off, CA$30 becomes CA$24. For a specific amount such as CA$23.95, edit the asking field directly.
 5. For a temporary sale, select the copies and choose **Promotion Price** if the workbook has that field. Choose 0%, 10% or 20%, check the count and click **Apply**. This uses the current asking price and rounds to cents. At 10% off CA$24, the promotion is CA$21.60 and the regular price stays CA$24.
 6. For a Music catalog sale, check availability, **For Sale** = Yes and **On Promotion** = Yes. The promotional amount must be positive and below the regular price. A 0% promotion gives no reduction. Calculating the amount alone leaves the flag unchanged.
@@ -46,7 +46,7 @@ Use **Music Master** or **Video Master** for the configured source. Use **Open**
 
 1. **Video identity:** the purple badge, title and path identify the Video source you opened.
 2. **Bulk Edit:** update appropriate fields such as Disc Condition, Case Condition, Physical Condition, Condition Notes or a fixed asking price.
-3. **Asking Price:** Video uses eBay Suggested CAD; Music uses Discogs Suggested. The pricing source changes with the profile.
+3. **Asking Price:** For Music choose Discogs, eBay, Average of both, Higher of both or Lower of both. Video uses eBay Suggested CAD.
 4. **Video ID:** permanent Video IDs are read-only. Do not use this field for a shelf label.
 5. **Local Copy #:** use the physical-copy label field when organizing your actual items.
 6. **Platform controls:** availability and listing information remain separate. Select the platform/state you intend to inspect.
