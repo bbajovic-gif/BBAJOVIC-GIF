@@ -65,6 +65,14 @@ Choose a task below. Keep the same physical copy in view by checking its identif
 2. Compare **Lowest (CAD)**, **Median (CAD)** and **Highest (CAD)** with **Discogs Suggested (CAD)**. The suggestion uses the median when available. A fallback based on Near Mint or Mint can repeat across the range. Inspect the vinyl and sleeve before using that figure. Existing prices may be retained.
 3. Check the selected row, click **Save MASTER** and reload. Use Master Editor to decide what to ask.
 
+### Fill missing eBay prices in one batch
+
+1. In **MOD3 → Music Master**, save edition corrections first. Select the copies with Ctrl or Shift and open **eBay Pricing…**. Check **Master selection only** and the highlighted rows.
+2. Click **Smart Average • Fill Missing** once. This button runs its own search and saves missing eBay suggestions together. You can leave the Medium checkbox alone. Existing suggestions, manual drafts, Discogs prices, asking prices and promotions stay unchanged.
+3. The Toolkit compares each copy separately, checking artist, title and format. It prefers catalog matches. Previously checked sold comparisons take priority over active listings. Prices more than 50% above or below the group median are excluded. At least three listings and a majority of the group must remain. Up to ten prices nearest the median are averaged in CAD before shipping.
+4. Check the summary. Choose **Smart Average review** in this dialog for unresolved copies. Check the edition with **Open ↗** or adjust the keywords. **Stop** finishes the current request and saves successful results. After a save failure, check the workbook before trying again.
+5. Close the dialog. Verify **eBay Suggested (CAD)**, **eBay Comparisons**, and **eBay Basis** for a sample copy. Active listings are asking prices. Check condition and shipping before setting your own price.
+
 ### Compare Discogs and eBay for any eligible Music copy
 
 1. In **MOD3 → Music Master**, select copies and open **eBay Pricing…**. The dialog opens with just your eligible selections, already highlighted for research. Clear **Master selection only** to browse the full list. With no rows selected it opens the full eligible list. Save any edition corrections first. **All eligible copies** includes Collection and Inventory copies with a permanent Copy ID, with or without a Discogs link. Choose **Missing Discogs suggestion** to fill gaps, **Missing eBay suggestion** for new research or **Both suggestions** to compare. Use **No Discogs Release ID** only to narrow the list to unlinked copies.
